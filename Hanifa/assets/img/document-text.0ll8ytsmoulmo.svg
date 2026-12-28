@@ -1,0 +1,9 @@
+<svg id="vuesax_linear_document-text" data-name="vuesax/linear/document-text" xmlns="http://www.w3.org/2000/svg" width="38.764" height="38.764" viewBox="0 0 38.764 38.764">
+  <g id="document-text">
+    <path id="Vector" d="M29.073,8.076V24.228c0,4.846-2.423,8.076-8.076,8.076H8.076C2.423,32.3,0,29.073,0,24.228V8.076C0,3.23,2.423,0,8.076,0H21C26.65,0,29.073,3.23,29.073,8.076Z" transform="translate(4.846 3.23)" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path id="Vector-2" data-name="Vector" d="M0,0V3.23a3.24,3.24,0,0,0,3.23,3.23h3.23" transform="translate(23.42 7.268)" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path id="Vector-3" data-name="Vector" d="M0,0H6.461" transform="translate(12.921 20.997)" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path id="Vector-4" data-name="Vector" d="M0,0H12.921" transform="translate(12.921 27.458)" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path id="Vector-5" data-name="Vector" d="M0,0H38.764V38.764H0Z" fill="none" opacity="0"/>
+  </g>
+</svg>

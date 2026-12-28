@@ -1,0 +1,16 @@
+<svg id="vuesax_linear_calendar-tick" data-name="vuesax/linear/calendar-tick" xmlns="http://www.w3.org/2000/svg" width="42.061" height="42.061" viewBox="0 0 42.061 42.061">
+  <g id="calendar-tick">
+    <path id="Vector" d="M0,0V5.258" transform="translate(14.02 3.505)" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path id="Vector-2" data-name="Vector" d="M0,0V5.258" transform="translate(28.041 3.505)" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path id="Vector-3" data-name="Vector" d="M0,0H29.793" transform="translate(6.134 15.931)" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <g id="Group" transform="translate(24.536 26.288)">
+      <path id="Vector-4" data-name="Vector" d="M14.02,7.01A6.872,6.872,0,0,1,13,10.62a6.957,6.957,0,0,1-5.994,3.4A6.844,6.844,0,0,1,2.4,12.268,6.3,6.3,0,0,1,1.016,10.62,6.872,6.872,0,0,1,0,7.01a7.01,7.01,0,0,1,14.02,0Z" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <path id="Vector-5" data-name="Vector" d="M0,1.718,1.735,3.453,5.468,0" transform="translate(4.276 5.293)" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    </g>
+    <path id="Vector-6" data-name="Vector" d="M31.546,8.763V22.538a7,7,0,0,0-12.268,4.627,6.872,6.872,0,0,0,1.016,3.61,6.3,6.3,0,0,0,1.385,1.647H8.763C2.629,32.422,0,28.917,0,23.659V8.763C0,3.505,2.629,0,8.763,0h14.02C28.917,0,31.546,3.505,31.546,8.763Z" transform="translate(5.258 6.134)" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path id="Vector-7" data-name="Vector" d="M0,0H42.061V42.061H0Z" fill="none" opacity="0"/>
+    <path id="Vector-8" data-name="Vector" d="M.495.5H.51" transform="translate(20.528 23.51)" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path id="Vector-9" data-name="Vector" d="M.495.5H.51" transform="translate(14.042 23.51)" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path id="Vector-10" data-name="Vector" d="M.495.5H.51" transform="translate(14.042 28.767)" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>የአፍሪካ አካዳሚ – አስተዳደር</title>
+<style>
+  :root{--brown:#4c241d;--gold:#c6a05a;--bg:#f6f1e9;--ok:#2d7a5f;--err:#b05a4f}
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,"Noto Sans Ethiopic",sans-serif;background:var(--bg);color:#2b2b2b;line-height:1.5}
+  header{background:var(--brown);color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+  header h1{font-size:1.05rem;margin:0} header a,header button{color:#fff;background:none;border:1px solid #fff6;border-radius:8px;padding:6px 10px;font-size:.85rem;text-decoration:none;cursor:pointer}
+  main{max-width:760px;margin:0 auto;padding:14px}
+  nav{display:flex;gap:6px;overflow-x:auto;margin-bottom:12px}
+  nav button{flex:1;white-space:nowrap;padding:10px 12px;border:0;border-radius:10px;background:#fff;font-size:.95rem;cursor:pointer}
+  nav button.on{background:var(--gold);color:#fff;font-weight:600}
+  section{display:none;background:#fff;border-radius:14px;padding:16px;box-shadow:0 2px 12px #0001;margin-bottom:14px} section.on{display:block}
+  h2{margin:0 0 12px;font-size:1.1rem;color:var(--brown)} h3{margin:18px 0 8px;font-size:1rem}
+  label{display:block;margin:12px 0 4px;font-size:.9rem;font-weight:600}
+  input,select{width:100%;padding:10px;border:1px solid #cfc6b8;border-radius:8px;font-size:1rem;background:#fff}
+  input[type=file]{padding:8px}
+  .row{display:flex;gap:10px} .row>*{flex:1}
+  .hint{font-size:.8rem;color:#777;margin:3px 0 0}
+  .btn{margin-top:16px;width:100%;padding:12px;border:0;border-radius:10px;background:var(--brown);color:#fff;font-size:1rem;cursor:pointer}
+  .btn:disabled{opacity:.5}
+  .small{width:auto;margin:0;padding:6px 10px;font-size:.85rem;border-radius:8px;border:1px solid #cfc6b8;background:#fff;cursor:pointer}
+  .small.del{color:var(--err);border-color:var(--err)}
+  .msg{min-height:1.3em;margin-top:10px;font-size:.92rem} .msg.ok{color:var(--ok)} .msg.err{color:var(--err)}
+  .list{list-style:none;margin:0;padding:0} .list li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid #eee;font-size:.92rem}
+  .list li span{overflow-wrap:anywhere} .acts{display:flex;gap:6px;flex-shrink:0}
+  progress{width:100%;height:10px;margin-top:6px;display:none}
+  #gate{max-width:420px;margin:40px auto;padding:0 14px}
+</style>
+</head>
+<body>
+<header><h1>አስተዳደር · Africa Academy</h1><span><a href="/">ድረ-ገጽ</a> <button id="logout" style="display:none">ውጣ</button></span></header>
+
+<div id="gate" style="display:none"></div>
+
+<main id="app" style="display:none">
+  <nav>
+    <button data-tab="lectures" class="on">ትምህርቶች</button>
+    <button data-tab="books">መጽሐፍት</button>
+    <button data-tab="grades">ውጤቶች</button>
+    <button data-tab="students">ተማሪዎች</button>
+  </nav>
+
+  <section id="lectures" class="on">
+    <h2>ቪዲዮና ኦዲዮ መጨመር</h2>
+    <div class="row">
+      <div><label for="lSubject">ትምህርት</label><select id="lSubject"></select></div>
+      <div><label for="lNumber">የትምህርት ቁጥር</label><input id="lNumber" type="number" min="0" max="200" value="1"><p class="hint">0 = የትምህርቱ መግቢያ ቪዲዮ</p></div>
+    </div>
+    <label for="lTitle">ርዕስ (አማራጭ)</label><input id="lTitle" maxlength="200">
+    <label for="lVideoFile">ቪዲዮ</label>
+    <input id="lVideoFile" type="file" accept="video/mp4,video/webm">
+    <input id="lVideoUrl" placeholder="ወይም አገናኝ ይለጥፉ (https://...)" style="margin-top:6px">
+    <progress id="lVideoProg" max="100"></progress>
+    <label for="lAudioFile">ኦዲዮ</label>
+    <input id="lAudioFile" type="file" accept="audio/mpeg,audio/mp4,.mp3,.m4a">
+    <input id="lAudioUrl" placeholder="ወይም አገናኝ ይለጥፉ (https://...)" style="margin-top:6px">
+    <progress id="lAudioProg" max="100"></progress>
+    <button class="btn" id="lSave">አስቀምጥ</button>
+    <p class="msg" id="lMsg" role="status"></p>
+    <h3>የተቀመጡ ትምህርቶች</h3>
+    <ul class="list" id="lList"></ul>
+  </section>
+
+  <section id="books">
+    <h2>የትምህርት መጽሐፍ</h2>
+    <label for="bSubject">ትምህርት</label><select id="bSubject"></select>
+    <label for="bPdfFile">መጽሐፍ (PDF)</label>
+    <input id="bPdfFile" type="file" accept="application/pdf">
+    <input id="bPdfUrl" placeholder="ወይም አገናኝ ይለጥፉ (https://...)" style="margin-top:6px">
+    <progress id="bPdfProg" max="100"></progress>
+    <label for="bCoverFile">የሽፋን ምስል (አማራጭ)</label>
+    <input id="bCoverFile" type="file" accept="image/webp,image/jpeg,image/png">
+    <input id="bCoverUrl" placeholder="ወይም አገናኝ ይለጥፉ (https://...)" style="margin-top:6px">
+    <progress id="bCoverProg" max="100"></progress>
+    <button class="btn" id="bSave">አስቀምጥ</button>
+    <p class="msg" id="bMsg" role="status"></p>
+  </section>
+
+  <section id="grades">
+    <h2>ውጤት መመዝገብ</h2>
+    <label for="gEmail">የተማሪው ኢሜይል</label><input id="gEmail" type="email" autocomplete="off">
+    <div class="row">
+      <div><label for="gSubject">ትምህርት</label><select id="gSubject"></select></div>
+      <div><label for="gKind">ግምገማ</label><input id="gKind" placeholder="Weekly Assessment 1" maxlength="60"></div>
+    </div>
+    <div class="row">
+      <div><label for="gScore">ውጤት</label><input id="gScore" type="number" min="0" step="any" inputmode="decimal"></div>
+      <div><label for="gMax">ከ</label><input id="gMax" type="number" min="1" step="any" value="100" inputmode="decimal"></div>
+    </div>
+    <button class="btn" id="gSave">መዝግብ</button>
+    <button class="btn" id="gShow" style="background:#fff;color:var(--brown);border:1px solid var(--brown)">የዚህን ተማሪ ውጤቶች አሳይ</button>
+    <p class="msg" id="gMsg" role="status"></p>
+    <ul class="list" id="gList"></ul>
+  </section>
+
+  <section id="students">
+    <h2>ተማሪዎች</h2>
+    <input id="sQuery" placeholder="በስም ወይም በኢሜይል ፈልግ" type="search">
+    <ul class="list" id="sList" style="margin-top:10px"></ul>
+  </section>
+</main>
+<script src="js/admin.js"></script>
+</body>
+</html>

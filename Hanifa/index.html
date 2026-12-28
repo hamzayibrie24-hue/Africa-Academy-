@@ -1,0 +1,1787 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="htmlRoot">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Africa Academy – Learn the Basics of Islam</title>
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#a97a34">
+<meta name="description" content="Africa Academy is a free online Islamic education program: four semesters, seven core subjects, taught by renowned scholars in Arabic, Amharic, Afaan Oromo and English.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Africa Academy">
+<meta property="og:title" content="Africa Academy – Learn the Basics of Islam">
+<meta property="og:description" content="Free online Islamic education: four semesters, seven core subjects, taught by renowned scholars.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Africa Academy","alternateName":"برنامج أكاديمية افريقيا","description":"Free online Islamic education program based on the Quran and Sunnah.","sameAs":["https://www.facebook.com/share/19M49TeUo5/","https://t.me/africaacademy_4th"]}</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<noscript><p style="padding:20px;text-align:center;font-family:sans-serif">Please enable JavaScript to use Africa Academy.</p></noscript>
+
+<!-- Shared brand icon -->
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true">
+  <defs>
+    
+<symbol id="logoIcon" viewBox="0 0 267 285">
+  <image href="assets/img/logo-map.png" x="0" y="0" width="267" height="285" preserveAspectRatio="xMidYMid meet"/>
+</symbol>
+  </defs>
+</svg>
+
+<div class="page" id="page">
+
+  <!-- ===================== HEADER ===================== -->
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+      <div class="names">
+        <span class="ar-name">برنامج أكاديمية افريقيا</span>
+        <span class="en-name">AFRICA ACADEMY</span>
+      </div>
+    </div>
+    <div class="header-actions">
+      <div class="gender-toggle">
+  <button aria-label="Sisters login" onclick="openLogin()">
+    <img loading="lazy" decoding="async" src="assets/img/female.svg" alt="" />
+  </button>
+  <div class="divider"></div>
+  <button aria-label="Brothers login" onclick="openLogin()">
+    <img loading="lazy" decoding="async" src="assets/img/male.svg" alt="" />
+  </button>
+</div>
+
+      <button class="menu-btn" id="menuBtn" onclick="toggleMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+    <a href="javascript:void(0)" onclick="goHome(); return false;" data-i18n="navHome">Home</a>
+
+      <div class="menu-toggle-row" id="aboutToggleRow" onclick="toggleAboutSubmenu()">
+        <span data-i18n="navAbout">About Us</span>
+        <svg class="menu-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+      </div>
+      <div class="menu-submenu" id="aboutSubmenu">
+        <div class="menu-submenu-inner">
+          <button onclick="openAboutAfrica()" data-i18n="footerVision2">About Africa Academy</button>
+          <button onclick="openAcademyProfile()" data-i18n="footerProfile2">Academy Profile</button>
+        </div>
+      </div>
+
+      <div class="menu-toggle-row" id="studyToggleRow" onclick="toggleStudySubmenu()">
+        <span data-i18n="navStudy">Study Plan</span>
+        <svg class="menu-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+      </div>
+      <div class="menu-submenu" id="studySubmenu">
+        <div class="menu-submenu-inner">
+          <button onclick="openCurriculum()" data-i18n="footerCurriculum">Curriculum</button>
+          <button onclick="openSchedule()" data-i18n="footerSchedule">Schedule</button>
+        </div>
+      </div>
+
+      <a href="javascript:void(0)" onclick="openFaculty()" data-i18n="navFaculty">Faculty Members</a>
+      <a href="javascript:void(0)" onclick="openKnowledgeSeries()" data-i18n="navKnowledge">Knowledge Series</a>
+      <a href="javascript:void(0)" onclick="openRegistration()" data-i18n="navRegistration">Registration</a>
+      <div class="lang-row" onclick="toggleLangDropdown('menuLangDD')" style="position:relative;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/></svg>
+        <span class="lang-current-label">En</span>
+        <div class="lang-dropdown" id="menuLangDD" style="top:calc(100% - 4px);right:20px;">
+          <button onclick="event.stopPropagation();setLang('ar')" data-lang-btn="ar">Ar</button>
+          <button onclick="event.stopPropagation();setLang('en')" data-lang-btn="en">En</button>
+          <button onclick="event.stopPropagation();setLang('am')" data-lang-btn="am">Am</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== LOGIN OVERLAY ===================== -->
+  <div class="login-overlay" id="loginOverlay">
+    <div class="login-topbar">
+      <div class="brand">
+        <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+        <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">Africa Academy</span></div>
+      </div>
+      <div class="login-topbar-right">
+        <div class="lang-switch">
+          <button class="lang-btn" onclick="toggleLangDropdown('loginLangDD')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/></svg>
+            <span class="lang-current-label">En</span>
+          </button>
+          <div class="lang-dropdown" id="loginLangDD">
+            <button onclick="setLang('ar')" data-lang-btn="ar">Ar</button>
+            <button onclick="setLang('en')" data-lang-btn="en">En</button>
+            <button onclick="setLang('am')" data-lang-btn="am">Am</button>
+          </div>
+        </div>
+        <button class="close-x" aria-label="Close" onclick="closeLogin()">✕</button>
+      </div>
+    </div>
+    <div class="login-card">
+      <h2 data-i18n="loginTitle">Participants Login</h2>
+      <p class="welcome" data-i18n="loginWelcome">Welcome</p>
+      <div class="field-label"><span data-i18n="emailLabel">Email</span></div>
+      <div class="input-wrap">
+        <span class="at">@</span>
+        <div class="sep"></div>
+        <input type="email" id="loginEmail" data-i18n-placeholder="emailLabel" placeholder="Email" onkeydown="if(event.key==='Enter')submitLogin()">
+      </div>
+      <div class="field-label"><span data-i18n="passwordLabel">Password</span></div>
+      <div class="input-wrap" style="margin-bottom:18px;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+        <div class="sep"></div>
+        <input type="password" id="loginPass" data-i18n-placeholder="passwordLabel" placeholder="Password" onkeydown="if(event.key==='Enter')submitLogin()">
+      </div>
+      <a class="login-forgot" href="javascript:void(0)" onclick="openReset()" data-i18n="forgot">I forgot my password</a>
+      <button class="login-btn" type="button" onclick="submitLogin()" data-i18n="loginBtn">Login</button>
+      <p class="reset-msg" id="loginMsg" role="status" style="text-align:center;"></p>
+      <p class="login-enroll"><span data-i18n="notEnrolled">Not enrolled yet? </span><a href="javascript:void(0)" onclick="exploreFromLogin()" data-i18n="exploreLink">Explore our programs</a></p>
+      <p class="login-enroll" style="margin-top:10px;"><span data-i18n="newHere">New participant? </span><a href="javascript:void(0)" onclick="openSignup()" data-i18n="createAcc">Create an account</a></p>
+    </div>
+    <p class="login-help" data-i18n-html="loginHelp">For help with logging in please visit our <a href="javascript:void(0)" onclick="openLoginSupport('Login to my profile')">FAQ page</a></p>
+    <div class="login-foot">
+      <span class="cc-name" data-i18n="copyrightText">Africa Academy©2026</span>
+      <a href="javascript:void(0)" onclick="openPrivacy()" class="cc-privacy" data-i18n="privacyPolicy">Privacy Policy</a>
+    </div>
+  </div>
+
+  <div class="login-overlay" id="resetOverlay">
+    <div class="login-topbar">
+      <div class="brand">
+        <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+        <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">Africa Academy</span></div>
+      </div>
+      <div class="login-topbar-right">
+        <div class="lang-switch">
+          <button class="lang-btn" onclick="toggleLangDropdown('resetLangDD')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/></svg>
+            <span class="lang-current-label">En</span>
+          </button>
+          <div class="lang-dropdown" id="resetLangDD">
+            <button onclick="setLang('ar')" data-lang-btn="ar">Ar</button>
+            <button onclick="setLang('en')" data-lang-btn="en">En</button>
+            <button onclick="setLang('am')" data-lang-btn="am">Am</button>
+          </div>
+        </div>
+        <button class="close-x" aria-label="Close" onclick="closeReset()">✕</button>
+      </div>
+    </div>
+    <div class="login-card reset-card" id="resetForm">
+      <svg class="reset-icon" viewBox="0 0 100 100" aria-hidden="true">
+        <defs><linearGradient id="rg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c6a05a"/><stop offset="1" stop-color="#4c241d"/></linearGradient></defs>
+        <circle cx="50" cy="52" r="38" fill="none" stroke="url(#rg)" stroke-width="6" stroke-linecap="round" stroke-dasharray="205 34" transform="rotate(-125 50 52)"/>
+        <path d="M13 34 L24 20 L31 38 Z" fill="url(#rg)"/>
+        <path d="M38 48 V42 a12 12 0 0 1 24 0 V48" fill="none" stroke="url(#rg)" stroke-width="7" stroke-linecap="round"/>
+        <rect x="30" y="47" width="40" height="30" rx="9" fill="url(#rg)"/>
+      </svg>
+      <h2 data-i18n="resetTitle">Reset your password</h2>
+      <p class="reset-desc" data-i18n="resetDesc">Enter the email address you registered with and we will send you a link to choose a new password. One password signs you in to every Africa Academy program you are enrolled in.</p>
+      <div class="field-label"><span data-i18n="emailLabel">Email</span></div>
+      <div class="input-wrap" style="margin-bottom:26px;">
+        <span class="at">@</span>
+        <div class="sep"></div>
+        <input type="email" id="resetEmail" data-i18n-placeholder="emailLabel" placeholder="Email">
+      </div>
+      <button class="login-btn" type="button" onclick="submitReset()" data-i18n="sendReset">Send reset link</button>
+      <p class="reset-msg" id="resetMsg" role="status"></p>
+      <p class="login-enroll"><a href="javascript:void(0)" onclick="backToSignIn()" data-i18n="backSignIn">Back to sign in</a></p>
+    </div>
+    <div class="login-card reset-card" id="resetSent" style="display:none;">
+      <svg class="reset-icon" viewBox="0 0 100 100" aria-hidden="true">
+        <defs><linearGradient id="rg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c6a05a"/><stop offset="1" stop-color="#4c241d"/></linearGradient></defs>
+        <circle cx="50" cy="50" r="50" fill="url(#rg2)"/>
+        <rect x="24" y="36" width="52" height="34" rx="6" fill="#fff"/>
+        <path d="M24 40 L50 24 L76 40 L50 54 Z" fill="#fff"/>
+        <path d="M32 40 L50 52 L68 40" fill="none" stroke="#7a4a22" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+      </svg>
+      <h2 data-i18n="checkTitle">Check your email</h2>
+      <p class="reset-desc" style="margin-bottom:14px;"><span data-i18n="checkP1">If an account uses this address, we have sent it a password reset link:</span><br><strong class="sent-email" id="sentEmail" dir="ltr"></strong></p>
+      <p class="reset-desc" style="margin-bottom:14px;" data-i18n="checkP2">Open the email and follow the link to choose a new password. The link works for one hour.</p>
+      <p class="reset-desc" data-i18n="checkP3">Nothing after a few minutes? Check your spam or junk folder, and make sure you typed the address you registered with.</p>
+      <p class="login-enroll"><a href="javascript:void(0)" onclick="resetDifferentEmail()" data-i18n="diffEmail">Use a different email address</a></p>
+      <p class="login-enroll" style="margin-top:14px;"><a href="javascript:void(0)" onclick="backToSignIn()" data-i18n="backSignIn">Back to sign in</a></p>
+    </div>
+    <p class="login-help" data-i18n-html="loginHelp">For help with logging in please visit our <a href="javascript:void(0)" onclick="openLoginSupport('Login to my profile')">FAQ page</a></p>
+    <div class="login-foot">
+      <span class="cc-name" data-i18n="copyrightText">Africa Academy©2026</span>
+      <a href="javascript:void(0)" onclick="openPrivacy()" class="cc-privacy" data-i18n="privacyPolicy">Privacy Policy</a>
+    </div>
+  </div>
+
+  <div class="login-overlay" id="signupOverlay">
+    <div class="login-topbar">
+      <div class="brand">
+        <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+        <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">Africa Academy</span></div>
+      </div>
+      <div class="login-topbar-right">
+        <div class="lang-switch">
+          <button class="lang-btn" onclick="toggleLangDropdown('signupLangDD')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/></svg>
+            <span class="lang-current-label">En</span>
+          </button>
+          <div class="lang-dropdown" id="signupLangDD">
+            <button onclick="setLang('ar')" data-lang-btn="ar">Ar</button>
+            <button onclick="setLang('en')" data-lang-btn="en">En</button>
+            <button onclick="setLang('am')" data-lang-btn="am">Am</button>
+          </div>
+        </div>
+        <button class="close-x" aria-label="Close" onclick="closeSignup()">✕</button>
+      </div>
+    </div>
+    <div class="login-card signup-card" id="signupForm">
+      <ol class="su-steps" id="suSteps" aria-label="Registration progress"></ol>
+      <div class="su-body" id="suBody"></div>
+      <p class="reset-msg" id="signupMsg" role="alert" style="text-align:center;"></p>
+      <div class="su-nav" id="suNav"></div>
+      <p class="login-enroll"><span data-i18n="haveAccount">Already registered? </span><a href="javascript:void(0)" onclick="backFromSignup()" data-i18n="loginLink">Log in</a></p>
+    </div>
+    <div class="login-card reset-card" id="signupDone" style="display:none;">
+      <svg class="reset-icon" viewBox="0 0 100 100" aria-hidden="true">
+        <defs><linearGradient id="rg3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c6a05a"/><stop offset="1" stop-color="#4c241d"/></linearGradient></defs>
+        <circle cx="50" cy="50" r="50" fill="url(#rg3)"/>
+        <rect x="24" y="36" width="52" height="34" rx="6" fill="#fff"/>
+        <path d="M32 40 L50 52 L68 40" fill="none" stroke="#7a4a22" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+      </svg>
+      <h2 data-i18n="sdTitle">Check your email</h2>
+      <p class="reset-desc" style="margin-bottom:14px;"><span data-i18n="sdP1">We have sent a confirmation link to:</span><br><strong class="sent-email" id="sDoneEmail" dir="ltr"></strong></p>
+      <p class="reset-desc" style="margin-bottom:14px;" data-i18n="sdP2">Open the email and confirm it to activate your participant account. You can then log in and access the resources while you wait for the semester to start.</p>
+      <p class="reset-desc" data-i18n="sdP3">Nothing after a few minutes? Check your spam or junk folder, and make sure you typed the address correctly.</p>
+      <p class="login-enroll"><a href="javascript:void(0)" onclick="backFromSignup()" data-i18n="backSignIn">Back to sign in</a></p>
+    </div>
+    <p class="login-help" data-i18n-html="loginHelp">For help with logging in please visit our <a href="javascript:void(0)" onclick="openLoginSupport('Login to my profile')">FAQ page</a></p>
+    <div class="login-foot">
+      <span class="cc-name" data-i18n="copyrightText">Africa Academy©2026</span>
+      <a href="javascript:void(0)" onclick="openPrivacy()" class="cc-privacy" data-i18n="privacyPolicy">Privacy Policy</a>
+    </div>
+  </div>
+
+  <!-- ===================== ABOUT AFRICA ACADEMY DETAIL PAGE ===================== -->
+  <div class="detail-overlay" id="aboutAfricaOverlay">
+    <div class="login-topbar">
+      <div class="brand">
+        <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+        <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">Africa Academy</span></div>
+      </div>
+      <button class="close-x" aria-label="Close" onclick="closeDetail('aboutAfricaOverlay')">✕</button>
+    </div>
+    <div class="page-banner"><h1 data-i18n="aboutAfricaBanner">About Africa Academy</h1></div>
+    <div class="detail-body">
+      <div class="detail-hero-img">
+        <div class="book-graphic"><img loading="lazy" decoding="async" src="assets/img/aqeedah-about.webp" alt=""></div>
+      </div>
+
+      <h2 class="dh" data-i18n="azTitle1">The Africa Academy Program</h2>
+      <p data-i18n="azP1">Balanced Islamic knowledge is among the most essential necessities for every individual Muslim in their life, and it's crucial for the entire Muslim community in its civilizational journey. Through authentic knowledge derived from the Quran and Sunnah, the nation ascends from the darkness of ignorance to the heights of glory and steadfastness. It's the optimal path to discerning the truth, following the path of moderation and righteousness, and it's the way to paradise. Hence, the Quranic texts emphasize the significance of elevating the status of those who possess knowledge.</p>
+
+      <div class="verse-block">
+        <span data-i18n="azVerse1">{Allah bears witness that Laa ilaaha illa Huwa (none has the right to be worshipped but He), and the angels, and those having knowledge (also give this witness); (He is always) maintaining His creation in Justice}</span>
+        <span class="src" data-i18n="azVerse1Src">Surat Aal-Imran: 18.</span>
+      </div>
+      <p data-i18n="azP2">Ash-Shawkani (may Allah have mercy on him) explained: The knowledgeable ones mentioned here are the scholars of the Quran and Sunnah.</p>
+
+      <div class="verse-block">
+        <span data-i18n="azVerse2">{And say, 'My Lord, increase me in knowledge.'}</span>
+        <span class="src" data-i18n="azVerse2Src">Surat Ta-Ha: 114.</span>
+      </div>
+      <p data-i18n="azP3">And in the hadith: Whoever takes a path upon which to obtain knowledge, Allah makes the path to Paradise easy for him.</p>
+      <div class="verse-block">
+        <span class="src" data-i18n="azHadithSrc">Narrated by Muslim.</span>
+      </div>
+      <p data-i18n="azP4">Al-Hafiz Ibn Hajar (may Allah have mercy on him) said: By knowledge, it refers to Sharia knowledge, which entails understanding what is obligatory upon the accountable individual in terms of their religious duties, worship, transactions, knowledge of Allah and His attributes, and what is obligatory towards Him, including fulfilling His commands and exalting Him from deficiencies.</p>
+      <p data-i18n="azP5">This program seeks to contribute to meeting the needs of Muslim communities, serving as a means to facilitate learning.</p>
+
+      <h3 class="dh" id="azVision" data-i18n="azMsgTitle">Message from Africa Academy</h3>
+      <p data-i18n="azMsgP1">Our aim is to present authentic balanced knowledge, based on the understanding of the best generations, and to excel in enhancing the user experience for those interested. We strive to innovate in delivering this knowledge through open virtual environments using the latest methods and means, combined with satellite broadcasting on Africa TV Channel (Arabic program only) and the internet.</p>
+      <p data-i18n="azMsgP2">We carefully select and craft reliable publications written in contemporary language with high linguistic and Sharia standards, while considering professional educational design.</p>
+
+      <h3 class="dh" data-i18n="azObjTitle">Objectives of Africa Academy Program:</h3>
+      <ul class="obj-list" id="azObjList"></ul>
+    </div>
+
+
+      <footer class="site-footer">
+    <div class="footer-brand">
+      <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+      <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">AFRICA ACADEMY</span></div>
+    </div>
+
+    <div class="social-row">
+      <a href="https://www.facebook.com/share/19M49TeUo5/" target="_blank" rel="noopener" aria-label="Facebook"><img loading="lazy" decoding="async" src="assets/img/facebook-light.08kyxycxasl37.svg" alt=""></a>
+      <a href="https://t.me/africaacademy_4th" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 3L2 11l6 2m14-10L15 20l-7-7m14-10L8 13"/></svg></a>
+      <a href="javascript:void(0)" aria-label="YouTube" data-social="youtube" hidden><img loading="lazy" decoding="async" src="assets/img/youtube-light.2w-mdy2twk3f0.svg" alt=""></a>
+    </div>
+
+    <p class="desc" data-i18n="footerDesc">Africa Academy program - An interactive online program accessible wherever you are, providing you with the opportunity to acquire Islamic knowledge based on the essential principles of Islam, as derived from the Quran, the Sunnah, and the understanding of the pious predecessors.</p>
+
+    <div class="footer-top">
+      <div class="about-column">
+        <h3 data-i18n="aboutEyebrow">About Africa Academy</h3>
+        <ul class="about-links">
+          <li><a href="#hero" onclick="goHome(); return false;" data-i18n="navHome">Home</a></li>
+          <li><a href="javascript:void(0)" onclick="openVision()" data-i18n="footerVision">Vision &amp; Mission</a></li>
+          <li><a href="javascript:void(0)" onclick="openAcademyProfile()" data-i18n="footerProfile">Academy Profile</a></li>
+          <li><a href="javascript:void(0)" onclick="openCurriculum()" data-i18n="footerCurriculum">Curriculum</a></li>
+        </ul>
+      </div>
+
+      <div class="about-column footer-second-column">
+        <h3 class="footer-heading-spacer" aria-hidden="true">&nbsp;</h3>
+        <ul class="about-links">
+          <li><a href="javascript:void(0)" onclick="openSchedule(); return false;" data-i18n="footerSchedule">Schedule</a></li>
+          <li><a href="javascript:void(0)" onclick="openFaculty()" data-i18n="navFaculty">Faculty Members</a></li>
+          <li><a href="javascript:void(0)" onclick="openKnowledgeSeries()" data-i18n="navKnowledge">Knowledge Series</a></li>
+          <li><a href="javascript:void(0)" onclick="openRegistration()" data-i18n="navRegistration">Registration</a></li>
+        </ul>
+      </div>
+
+      <div class="more-column">
+        <h3 data-i18n="footerMoreTitle">More</h3>
+        <ul class="more-links">
+          <li><a href="javascript:void(0)" onclick="openPrivacy()" data-i18n="footerPrivacy">Privacy Policy</a></li>
+          <li><a href="javascript:void(0)" onclick="openCookies()" data-i18n="footerCookies">Cookies</a></li>
+          <li><a href="javascript:void(0)" onclick="openSitemap()" data-i18n="footerSitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+      <div class="footer-info">
+        <div class="info-item">
+          <img loading="lazy" decoding="async" class="footer-satellite-icon" src="assets/img/gps.svg" alt="" aria-hidden="true" />
+
+          <span data-i18n="satelliteInfo">Nilesat 11277V</span>
+        </div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Hotbird 11747V</span></div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Symbol Rate 27.500</span></div>
+      </div>
+
+      <div class="footer-brand-bottom">
+        <div class="footer-logo"><svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg></div>
+        <div class="footer-copy" data-i18n="copyrightText">Africa Academy©2026</div>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <!-- ===================== ACADEMY PROFILE DETAIL PAGE ===================== -->
+  <div class="detail-overlay" id="academyProfileOverlay">
+    <div class="login-topbar">
+      <div class="brand">
+        <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+        <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">Africa Academy</span></div>
+      </div>
+      <button class="close-x" aria-label="Close" onclick="closeDetail('academyProfileOverlay')">✕</button>
+    </div>
+    <div class="page-banner"><h1 data-i18n="apBanner">Academy Profile</h1></div>
+    <div class="detail-body">
+      <div class="quote-highlight-card">
+        <div class="qmark">&rdquo;</div>
+        <div class="qtext" data-i18n="apQuote">Seeking knowledge is obligatory for every Muslim.</div>
+        <div class="qsrc" data-i18n="apQuoteSrc">Sunan Ibn Majah</div>
+      </div>
+      <h2 class="dh" data-i18n="apTitle">Africa Academy Program</h2>
+      <p data-i18n="apP1">The Prophet ﷺ emphasized the significance of seeking knowledge when he said: 'Seeking knowledge is an obligation upon every Muslim' (Sunan ibn Majah). Inspired by this obligation, we established Africa Academy with the belief that every Muslim should have access to authentic and essential Islamic knowledge.</p>
+      <p data-i18n="apP2">At Africa Academy, we understand that seeking Islamic knowledge can be challenging for many due to various limitations, such as a lack of access to qualified scholars, time constraints, and geographical barriers. With our online educational platform, we aim to remove these barriers and provide an engaging learning experience that can be accessed from anywhere in the world.</p>
+      <p data-i18n="apP3">We consider seeking Islamic knowledge not only an obligation but a privilege as well. It is a journey that is both rewarding and enriching, and we feel honoured to be a part of that journey for Muslims worldwide.</p>
+    </div>
+
+  
+      <footer class="site-footer">
+    <div class="footer-brand">
+      <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+      <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">AFRICA ACADEMY</span></div>
+    </div>
+
+    <div class="social-row">
+      <a href="https://www.facebook.com/share/19M49TeUo5/" target="_blank" rel="noopener" aria-label="Facebook"><img loading="lazy" decoding="async" src="assets/img/facebook-light.08kyxycxasl37.svg" alt=""></a>
+      <a href="https://t.me/africaacademy_4th" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 3L2 11l6 2m14-10L15 20l-7-7m14-10L8 13"/></svg></a>
+      <a href="javascript:void(0)" aria-label="YouTube" data-social="youtube" hidden><img loading="lazy" decoding="async" src="assets/img/youtube-light.2w-mdy2twk3f0.svg" alt=""></a>
+    </div>
+
+    <p class="desc" data-i18n="footerDesc">Africa Academy program - An interactive online program accessible wherever you are, providing you with the opportunity to acquire Islamic knowledge based on the essential principles of Islam, as derived from the Quran, the Sunnah, and the understanding of the pious predecessors.</p>
+
+    <div class="footer-top">
+      <div class="about-column">
+        <h3 data-i18n="aboutEyebrow">About Africa Academy</h3>
+        <ul class="about-links">
+          <li><a href="#hero" onclick="goHome(); return false;" data-i18n="navHome">Home</a></li>
+          <li><a href="javascript:void(0)" onclick="openVision()" data-i18n="footerVision">Vision &amp; Mission</a></li>
+          <li><a href="javascript:void(0)" onclick="openAcademyProfile()" data-i18n="footerProfile">Academy Profile</a></li>
+          <li><a href="javascript:void(0)" onclick="openCurriculum()" data-i18n="footerCurriculum">Curriculum</a></li>
+        </ul>
+      </div>
+
+      <div class="about-column footer-second-column">
+        <h3 class="footer-heading-spacer" aria-hidden="true">&nbsp;</h3>
+        <ul class="about-links">
+          <li><a href="javascript:void(0)" onclick="openSchedule(); return false;" data-i18n="footerSchedule">Schedule</a></li>
+          <li><a href="javascript:void(0)" onclick="openFaculty()" data-i18n="navFaculty">Faculty Members</a></li>
+          <li><a href="javascript:void(0)" onclick="openKnowledgeSeries()" data-i18n="navKnowledge">Knowledge Series</a></li>
+          <li><a href="javascript:void(0)" onclick="openRegistration()" data-i18n="navRegistration">Registration</a></li>
+        </ul>
+      </div>
+
+      <div class="more-column">
+        <h3 data-i18n="footerMoreTitle">More</h3>
+        <ul class="more-links">
+          <li><a href="javascript:void(0)" onclick="openPrivacy()" data-i18n="footerPrivacy">Privacy Policy</a></li>
+          <li><a href="javascript:void(0)" onclick="openCookies()" data-i18n="footerCookies">Cookies</a></li>
+          <li><a href="javascript:void(0)" onclick="openSitemap()" data-i18n="footerSitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+      <div class="footer-info">
+        <div class="info-item">
+          <img loading="lazy" decoding="async" class="footer-satellite-icon" src="assets/img/gps.svg" alt="" aria-hidden="true" />
+
+          <span data-i18n="satelliteInfo">Nilesat 11277V</span>
+        </div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Hotbird 11747V</span></div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Symbol Rate 27.500</span></div>
+      </div>
+
+      <div class="footer-brand-bottom">
+        <div class="footer-logo"><svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg></div>
+        <div class="footer-copy" data-i18n="copyrightText">Africa Academy©2026</div>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <!-- ===================== privacyOverlay ===================== -->
+  <div class="detail-overlay" id="privacyOverlay">
+    <div class="login-topbar">
+      <div class="brand">
+        <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+        <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">Africa Academy</span></div>
+      </div>
+      <button class="close-x" aria-label="Close" onclick="closeDetail('privacyOverlay')">✕</button>
+    </div>
+    <div class="page-banner"><h1 data-i18n="footerPrivacy">Privacy Policy</h1></div>
+    <div class="detail-body policy" id="privacyBody" dir="ltr" lang="en">
+      <h4>Introduction</h4>
+      <p>Africa Academy respects the privacy of its users. The protection of personal data is therefore of great importance when carrying out our activities. Personal data is treated and protected with the greatest possible care.</p>
+      <p>Africa Academy adheres to the requirements and data processing set by the General Data Protection Regulation (GDPR). The responsible department for data processing can be contacted at privacy@africa-academy.com.</p>
+      <h4>What is personal data?</h4>
+      <p>Personal data is information that relates to an individual and can lead to the identification of a person. You share personal data with us if you are a user of the academy. Examples of personal data are your name, your telephone number, your e-mail address or that of your computer.</p>
+      <h4>What information do we collect and why?</h4>
+      <p>Below you can read what information we collect and for what purpose. For these purposes, the provision and processing of personal data are mandatory because otherwise we cannot register you or provide the program that we promised and agreed with upon your registration. This obligation does not, of course, apply to goals for which we separately request your permission.</p>
+      <p>A. Program enrollment</p>
+      <p>In order to be able to offer you the program, we collect and process personal data. We explain this further below.</p>
+      <p>Program Services</p>
+      <p>As a user, you will communicate and interact, participate in exams, and request certificates.</p>
+      <p>We do this in order to be able to guide you as a user and thus to execute the agreement that we have concluded with you.</p>
+      <p>Which data do we process?</p>
+      <p>In the first place, we process your contact details. Think of your name, address, place of residence, date of birth and e-mail address. Secondly, we process data for user segmentation and program personalization, like gender, profession, educational background, and marital status. We also process data as part of your studies like grades, forum feedback, and certificates.</p>
+      <p>How long do we keep your data?</p>
+      <p>Africa Academy stores only necessary personal data during the program. During the program, Africa Academy needs to keep the student data to ensure personalized student experience. Historical study data is required to offer future programs and to improve our courses. After completing the program with a positive result, the student receives a certificate. After graduation, we keep the data for twenty years in order to allow the student to regenerate certificates in cases of loss and to process certificate verifications if requested. Another reason for this term is the development and offering of additional courses for graduate students. However, the student has the opportunity to request Africa Academy to delete his or her data. In case of data deletion, the student progress will be lost, and if the student would like to continue the program, he must re-register and start from the beginning of the program. In the case of a graduate student, the student is not able to regenerate his certificates or process certificate verifications. If the deleted student would like to study newly designed programs in the future, the student needs to re-register and start from the beginning of the program.</p>
+      <p>B. Administration</p>
+      <p>If you register with us, we record and process personal data. Think of name and address details and various data related to the program. Changes may occur during the program. For example, if you emigrate, you have the ability to change your location details.</p>
+      <p>We do this to serve you as a customer and to provide the program. In other words: to be able to execute the agreement that we have concluded with you.</p>
+      <h4>4- Your privacy rights</h4>
+      <p>Your data is yours and therefore you have rights. For example, you have the right to ask us to change your address details. Below you can see which rights you have.</p>
+      <p>Right to view</p>
+      <p>Right to rectification</p>
+      <p>Right to data portability</p>
+      <p>Right to forget</p>
+      <p>If you want to make use of one of your rights, you can contact the responsible department for data processing at privacy@africa-academy.com. You will receive a confirmation of receipt from us after which we will process the request. You can only submit a request for yourself. Requests need to be requested by the user, else we are not authorized to process the request.</p>
+      <h4>Our response</h4>
+      <p>You will receive a response within one month after receiving your request. If the request is complex it may take more time to process and if that occurs we will inform you and it will not exceed more than three months.</p>
+    </div>
+    <footer class="site-footer">
+    <div class="footer-brand">
+      <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+      <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">AFRICA ACADEMY</span></div>
+    </div>
+
+    <div class="social-row">
+      <a href="https://www.facebook.com/share/19M49TeUo5/" target="_blank" rel="noopener" aria-label="Facebook"><img loading="lazy" decoding="async" src="assets/img/facebook-light.08kyxycxasl37.svg" alt=""></a>
+      <a href="https://t.me/africaacademy_4th" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 3L2 11l6 2m14-10L15 20l-7-7m14-10L8 13"/></svg></a>
+      <a href="javascript:void(0)" aria-label="YouTube" data-social="youtube" hidden><img loading="lazy" decoding="async" src="assets/img/youtube-light.2w-mdy2twk3f0.svg" alt=""></a>
+    </div>
+
+    <p class="desc" data-i18n="footerDesc">Africa Academy program - An interactive online program accessible wherever you are, providing you with the opportunity to acquire Islamic knowledge based on the essential principles of Islam, as derived from the Quran, the Sunnah, and the understanding of the pious predecessors.</p>
+
+    <div class="footer-top">
+      <div class="about-column">
+        <h3 data-i18n="aboutEyebrow">About Africa Academy</h3>
+        <ul class="about-links">
+          <li><a href="#hero" onclick="goHome(); return false;" data-i18n="navHome">Home</a></li>
+          <li><a href="javascript:void(0)" onclick="openVision()" data-i18n="footerVision">Vision &amp; Mission</a></li>
+          <li><a href="javascript:void(0)" onclick="openAcademyProfile()" data-i18n="footerProfile">Academy Profile</a></li>
+          <li><a href="javascript:void(0)" onclick="openCurriculum()" data-i18n="footerCurriculum">Curriculum</a></li>
+        </ul>
+      </div>
+
+      <div class="about-column footer-second-column">
+        <h3 class="footer-heading-spacer" aria-hidden="true">&nbsp;</h3>
+        <ul class="about-links">
+          <li><a href="javascript:void(0)" onclick="openSchedule(); return false;" data-i18n="footerSchedule">Schedule</a></li>
+          <li><a href="javascript:void(0)" onclick="openFaculty()" data-i18n="navFaculty">Faculty Members</a></li>
+          <li><a href="javascript:void(0)" onclick="openKnowledgeSeries()" data-i18n="navKnowledge">Knowledge Series</a></li>
+          <li><a href="javascript:void(0)" onclick="openRegistration()" data-i18n="navRegistration">Registration</a></li>
+        </ul>
+      </div>
+
+      <div class="more-column">
+        <h3 data-i18n="footerMoreTitle">More</h3>
+        <ul class="more-links">
+          <li><a href="javascript:void(0)" onclick="openPrivacy()" data-i18n="footerPrivacy">Privacy Policy</a></li>
+          <li><a href="javascript:void(0)" onclick="openCookies()" data-i18n="footerCookies">Cookies</a></li>
+          <li><a href="javascript:void(0)" onclick="openSitemap()" data-i18n="footerSitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+      <div class="footer-info">
+        <div class="info-item">
+          <img loading="lazy" decoding="async" class="footer-satellite-icon" src="assets/img/gps.svg" alt="" aria-hidden="true" />
+
+          <span data-i18n="satelliteInfo">Nilesat 11277V</span>
+        </div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Hotbird 11747V</span></div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Symbol Rate 27.500</span></div>
+      </div>
+
+      <div class="footer-brand-bottom">
+        <div class="footer-logo"><svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg></div>
+        <div class="footer-copy" data-i18n="copyrightText">Africa Academy©2026</div>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <!-- ===================== cookiesOverlay ===================== -->
+  <div class="detail-overlay" id="cookiesOverlay">
+    <div class="login-topbar">
+      <div class="brand">
+        <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+        <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">Africa Academy</span></div>
+      </div>
+      <button class="close-x" aria-label="Close" onclick="closeDetail('cookiesOverlay')">✕</button>
+    </div>
+    <div class="page-banner"><h1 data-i18n="cookiesBanner">Cookies policy</h1></div>
+    <div class="detail-body policy" id="cookiesBody" dir="ltr" lang="en">
+      <p>Cookies are small text files that can be used by websites to make user experiences more efficient. By law, we may store cookies on your device if they are strictly necessary for the use of the site. We need your permission for all other types of cookies. You can only use the site if you agree to our terms and conditions.</p>
+      <h4>Necessary cookies</h4>
+      <p>Necessary cookies help make our website(s) more usable by enabling basic functions such as page navigation and access to secure areas of the website. The website cannot function properly without these cookies.</p>
+      <h4>Preference Cookies</h4>
+      <p>Preference cookies ensure that our website can remember information that influences the behavior and design of the website, such as the preferred language.</p>
+      <h4>Statistical cookies</h4>
+      <p>Statistical cookies help us understand how our visitors use our website. The insights we gain from this enables us to improve the user experience. The visitor data is collected and reported anonymously.</p>
+      <p>In addition to cookies from Africa Academy, Google Analytics is also used. These cookies are placed by Google inc.</p>
+    </div>
+    <footer class="site-footer">
+    <div class="footer-brand">
+      <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+      <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">AFRICA ACADEMY</span></div>
+    </div>
+
+    <div class="social-row">
+      <a href="https://www.facebook.com/share/19M49TeUo5/" target="_blank" rel="noopener" aria-label="Facebook"><img loading="lazy" decoding="async" src="assets/img/facebook-light.08kyxycxasl37.svg" alt=""></a>
+      <a href="https://t.me/africaacademy_4th" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 3L2 11l6 2m14-10L15 20l-7-7m14-10L8 13"/></svg></a>
+      <a href="javascript:void(0)" aria-label="YouTube" data-social="youtube" hidden><img loading="lazy" decoding="async" src="assets/img/youtube-light.2w-mdy2twk3f0.svg" alt=""></a>
+    </div>
+
+    <p class="desc" data-i18n="footerDesc">Africa Academy program - An interactive online program accessible wherever you are, providing you with the opportunity to acquire Islamic knowledge based on the essential principles of Islam, as derived from the Quran, the Sunnah, and the understanding of the pious predecessors.</p>
+
+    <div class="footer-top">
+      <div class="about-column">
+        <h3 data-i18n="aboutEyebrow">About Africa Academy</h3>
+        <ul class="about-links">
+          <li><a href="#hero" onclick="goHome(); return false;" data-i18n="navHome">Home</a></li>
+          <li><a href="javascript:void(0)" onclick="openVision()" data-i18n="footerVision">Vision &amp; Mission</a></li>
+          <li><a href="javascript:void(0)" onclick="openAcademyProfile()" data-i18n="footerProfile">Academy Profile</a></li>
+          <li><a href="javascript:void(0)" onclick="openCurriculum()" data-i18n="footerCurriculum">Curriculum</a></li>
+        </ul>
+      </div>
+
+      <div class="about-column footer-second-column">
+        <h3 class="footer-heading-spacer" aria-hidden="true">&nbsp;</h3>
+        <ul class="about-links">
+          <li><a href="javascript:void(0)" onclick="openSchedule(); return false;" data-i18n="footerSchedule">Schedule</a></li>
+          <li><a href="javascript:void(0)" onclick="openFaculty()" data-i18n="navFaculty">Faculty Members</a></li>
+          <li><a href="javascript:void(0)" onclick="openKnowledgeSeries()" data-i18n="navKnowledge">Knowledge Series</a></li>
+          <li><a href="javascript:void(0)" onclick="openRegistration()" data-i18n="navRegistration">Registration</a></li>
+        </ul>
+      </div>
+
+      <div class="more-column">
+        <h3 data-i18n="footerMoreTitle">More</h3>
+        <ul class="more-links">
+          <li><a href="javascript:void(0)" onclick="openPrivacy()" data-i18n="footerPrivacy">Privacy Policy</a></li>
+          <li><a href="javascript:void(0)" onclick="openCookies()" data-i18n="footerCookies">Cookies</a></li>
+          <li><a href="javascript:void(0)" onclick="openSitemap()" data-i18n="footerSitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+      <div class="footer-info">
+        <div class="info-item">
+          <img loading="lazy" decoding="async" class="footer-satellite-icon" src="assets/img/gps.svg" alt="" aria-hidden="true" />
+
+          <span data-i18n="satelliteInfo">Nilesat 11277V</span>
+        </div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Hotbird 11747V</span></div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Symbol Rate 27.500</span></div>
+      </div>
+
+      <div class="footer-brand-bottom">
+        <div class="footer-logo"><svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg></div>
+        <div class="footer-copy" data-i18n="copyrightText">Africa Academy©2026</div>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <!-- ===================== sitemapOverlay ===================== -->
+  <div class="detail-overlay" id="sitemapOverlay">
+    <div class="login-topbar">
+      <div class="brand">
+        <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+        <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">Africa Academy</span></div>
+      </div>
+      <button class="close-x" aria-label="Close" onclick="closeDetail('sitemapOverlay')">✕</button>
+    </div>
+    <div class="page-banner"><h1 data-i18n="sitemapBanner">Site Map</h1></div>
+    <div class="detail-body policy" dir="ltr" lang="en">
+      <h2 class="dh" data-i18n="sitemapBanner">Site Map</h2>
+      <ul class="sitemap-list" dir="auto">
+        <li class="sm-h"><a href="javascript:void(0)" onclick="goHome()" data-i18n="navHome">Home</a></li>
+        <li><a href="javascript:void(0)" onclick="openFaculty()" data-i18n="navFaculty">Faculty Members</a></li>
+        <li><a href="javascript:void(0)" onclick="openKnowledgeSeries()" data-i18n="navKnowledge">Knowledge Series</a></li>
+        <li><a href="javascript:void(0)" onclick="openRegistration()" data-i18n="navRegistration">Registration</a></li>
+        <li class="sm-h"><span data-i18n="aboutEyebrow">About Africa Academy</span></li>
+        <li><a href="javascript:void(0)" onclick="openAboutAfrica()" data-i18n="aboutEyebrow">About Africa Academy</a></li>
+        <li><a href="javascript:void(0)" onclick="openVision()" data-i18n="footerVision">Vision &amp; Mission</a></li>
+        <li><a href="javascript:void(0)" onclick="openAcademyProfile()" data-i18n="footerProfile">Academy Profile</a></li>
+        <li class="sm-h"><span data-i18n="sitemapEdu">Educational Program</span></li>
+        <li><a href="javascript:void(0)" onclick="openCurriculum()" data-i18n="footerCurriculum">Curriculum</a></li>
+        <li><a href="javascript:void(0)" onclick="openSchedule()" data-i18n="footerSchedule">Schedule</a></li>
+        <li class="sm-h"><span data-i18n="footerMoreTitle">More</span></li>
+        <li><a href="javascript:void(0)" onclick="openPrivacy()" data-i18n="footerPrivacy">Privacy Policy</a></li>
+        <li><a href="javascript:void(0)" onclick="openCookies()" data-i18n="footerCookies">Cookies</a></li>
+      </ul>
+    </div>
+    <footer class="site-footer">
+    <div class="footer-brand">
+      <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+      <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">AFRICA ACADEMY</span></div>
+    </div>
+
+    <div class="social-row">
+      <a href="https://www.facebook.com/share/19M49TeUo5/" target="_blank" rel="noopener" aria-label="Facebook"><img loading="lazy" decoding="async" src="assets/img/facebook-light.08kyxycxasl37.svg" alt=""></a>
+      <a href="https://t.me/africaacademy_4th" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 3L2 11l6 2m14-10L15 20l-7-7m14-10L8 13"/></svg></a>
+      <a href="javascript:void(0)" aria-label="YouTube" data-social="youtube" hidden><img loading="lazy" decoding="async" src="assets/img/youtube-light.2w-mdy2twk3f0.svg" alt=""></a>
+    </div>
+
+    <p class="desc" data-i18n="footerDesc">Africa Academy program - An interactive online program accessible wherever you are, providing you with the opportunity to acquire Islamic knowledge based on the essential principles of Islam, as derived from the Quran, the Sunnah, and the understanding of the pious predecessors.</p>
+
+    <div class="footer-top">
+      <div class="about-column">
+        <h3 data-i18n="aboutEyebrow">About Africa Academy</h3>
+        <ul class="about-links">
+          <li><a href="#hero" onclick="goHome(); return false;" data-i18n="navHome">Home</a></li>
+          <li><a href="javascript:void(0)" onclick="openVision()" data-i18n="footerVision">Vision &amp; Mission</a></li>
+          <li><a href="javascript:void(0)" onclick="openAcademyProfile()" data-i18n="footerProfile">Academy Profile</a></li>
+          <li><a href="javascript:void(0)" onclick="openCurriculum()" data-i18n="footerCurriculum">Curriculum</a></li>
+        </ul>
+      </div>
+
+      <div class="about-column footer-second-column">
+        <h3 class="footer-heading-spacer" aria-hidden="true">&nbsp;</h3>
+        <ul class="about-links">
+          <li><a href="javascript:void(0)" onclick="openSchedule(); return false;" data-i18n="footerSchedule">Schedule</a></li>
+          <li><a href="javascript:void(0)" onclick="openFaculty()" data-i18n="navFaculty">Faculty Members</a></li>
+          <li><a href="javascript:void(0)" onclick="openKnowledgeSeries()" data-i18n="navKnowledge">Knowledge Series</a></li>
+          <li><a href="javascript:void(0)" onclick="openRegistration()" data-i18n="navRegistration">Registration</a></li>
+        </ul>
+      </div>
+
+      <div class="more-column">
+        <h3 data-i18n="footerMoreTitle">More</h3>
+        <ul class="more-links">
+          <li><a href="javascript:void(0)" onclick="openPrivacy()" data-i18n="footerPrivacy">Privacy Policy</a></li>
+          <li><a href="javascript:void(0)" onclick="openCookies()" data-i18n="footerCookies">Cookies</a></li>
+          <li><a href="javascript:void(0)" onclick="openSitemap()" data-i18n="footerSitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+      <div class="footer-info">
+        <div class="info-item">
+          <img loading="lazy" decoding="async" class="footer-satellite-icon" src="assets/img/gps.svg" alt="" aria-hidden="true" />
+
+          <span data-i18n="satelliteInfo">Nilesat 11277V</span>
+        </div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Hotbird 11747V</span></div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Symbol Rate 27.500</span></div>
+      </div>
+
+      <div class="footer-brand-bottom">
+        <div class="footer-logo"><svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg></div>
+        <div class="footer-copy" data-i18n="copyrightText">Africa Academy©2026</div>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <!-- ===================== LOGIN SUPPORT OVERLAY ===================== -->
+  <div class="detail-overlay" id="supportOverlay">
+    <div class="login-topbar">
+      <div class="brand">
+        <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+        <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">Africa Academy</span></div>
+      </div>
+      <button class="close-x" aria-label="Close" onclick="closeDetail('supportOverlay')">✕</button>
+    </div>
+    <div class="page-banner"><h1 data-i18n="supportBanner">Login Support</h1></div>
+    <div class="support-hero">
+      <p data-i18n="supportHero">Please take a look at the search results below</p>
+      <div class="support-search">
+        <input type="text" id="supportQuery" placeholder="Login to my profile" onkeydown="if(event.key==='Enter')runSupportSearch()">
+        <button type="button" onclick="runSupportSearch()" data-i18n="searchBtn">SEARCH</button>
+      </div>
+    </div>
+    <div class="support-body" dir="ltr" lang="en">
+      <div id="supportResults"></div>
+      <h4 class="popular-title" data-i18n="popularTitle">Most Popular Articles</h4>
+      <ul class="popular-list" id="popularList"></ul>
+    </div>
+    <footer class="site-footer">
+    <div class="footer-brand">
+      <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+      <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">AFRICA ACADEMY</span></div>
+    </div>
+
+    <div class="social-row">
+      <a href="https://www.facebook.com/share/19M49TeUo5/" target="_blank" rel="noopener" aria-label="Facebook"><img loading="lazy" decoding="async" src="assets/img/facebook-light.08kyxycxasl37.svg" alt=""></a>
+      <a href="https://t.me/africaacademy_4th" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 3L2 11l6 2m14-10L15 20l-7-7m14-10L8 13"/></svg></a>
+      <a href="javascript:void(0)" aria-label="YouTube" data-social="youtube" hidden><img loading="lazy" decoding="async" src="assets/img/youtube-light.2w-mdy2twk3f0.svg" alt=""></a>
+    </div>
+
+    <p class="desc" data-i18n="footerDesc">Africa Academy program - An interactive online program accessible wherever you are, providing you with the opportunity to acquire Islamic knowledge based on the essential principles of Islam, as derived from the Quran, the Sunnah, and the understanding of the pious predecessors.</p>
+
+    <div class="footer-top">
+      <div class="about-column">
+        <h3 data-i18n="aboutEyebrow">About Africa Academy</h3>
+        <ul class="about-links">
+          <li><a href="#hero" onclick="goHome(); return false;" data-i18n="navHome">Home</a></li>
+          <li><a href="javascript:void(0)" onclick="openVision()" data-i18n="footerVision">Vision &amp; Mission</a></li>
+          <li><a href="javascript:void(0)" onclick="openAcademyProfile()" data-i18n="footerProfile">Academy Profile</a></li>
+          <li><a href="javascript:void(0)" onclick="openCurriculum()" data-i18n="footerCurriculum">Curriculum</a></li>
+        </ul>
+      </div>
+
+      <div class="about-column footer-second-column">
+        <h3 class="footer-heading-spacer" aria-hidden="true">&nbsp;</h3>
+        <ul class="about-links">
+          <li><a href="javascript:void(0)" onclick="openSchedule(); return false;" data-i18n="footerSchedule">Schedule</a></li>
+          <li><a href="javascript:void(0)" onclick="openFaculty()" data-i18n="navFaculty">Faculty Members</a></li>
+          <li><a href="javascript:void(0)" onclick="openKnowledgeSeries()" data-i18n="navKnowledge">Knowledge Series</a></li>
+          <li><a href="javascript:void(0)" onclick="openRegistration()" data-i18n="navRegistration">Registration</a></li>
+        </ul>
+      </div>
+
+      <div class="more-column">
+        <h3 data-i18n="footerMoreTitle">More</h3>
+        <ul class="more-links">
+          <li><a href="javascript:void(0)" onclick="openPrivacy()" data-i18n="footerPrivacy">Privacy Policy</a></li>
+          <li><a href="javascript:void(0)" onclick="openCookies()" data-i18n="footerCookies">Cookies</a></li>
+          <li><a href="javascript:void(0)" onclick="openSitemap()" data-i18n="footerSitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+      <div class="footer-info">
+        <div class="info-item">
+          <img loading="lazy" decoding="async" class="footer-satellite-icon" src="assets/img/gps.svg" alt="" aria-hidden="true" />
+
+          <span data-i18n="satelliteInfo">Nilesat 11277V</span>
+        </div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Hotbird 11747V</span></div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Symbol Rate 27.500</span></div>
+      </div>
+
+      <div class="footer-brand-bottom">
+        <div class="footer-logo"><svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg></div>
+        <div class="footer-copy" data-i18n="copyrightText">Africa Academy©2026</div>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <div class="detail-overlay dash-overlay" id="dashOverlay"></div>
+  <div class="detail-overlay dash-overlay" id="courseOverlay"></div>
+
+  <!-- ===================== VISION & MISSION OVERLAY ===================== -->
+  <div class="detail-overlay" id="visionOverlay">
+    <div class="login-topbar">
+      <div class="brand">
+        <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+        <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">Africa Academy</span></div>
+      </div>
+      <button class="close-x" aria-label="Close" onclick="closeDetail('visionOverlay')">✕</button>
+    </div>
+    <div class="page-banner"><h1 data-i18n="visionBanner">Vision &amp; Mission</h1></div>
+    <div class="detail-body">
+      <h2 class="dh" data-i18n="azMsgTitle">Message from Africa Academy</h2>
+      <p data-i18n="azMsgP1"></p>
+      <p data-i18n="azMsgP2"></p>
+      <h3 class="dh" data-i18n="azObjTitle">Objectives of Africa Academy Program:</h3>
+      <ul class="obj-list" id="vsObjList"></ul>
+    </div>
+    <footer class="site-footer">
+    <div class="footer-brand">
+      <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+      <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">AFRICA ACADEMY</span></div>
+    </div>
+
+    <div class="social-row">
+      <a href="https://www.facebook.com/share/19M49TeUo5/" target="_blank" rel="noopener" aria-label="Facebook"><img loading="lazy" decoding="async" src="assets/img/facebook-light.08kyxycxasl37.svg" alt=""></a>
+      <a href="https://t.me/africaacademy_4th" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 3L2 11l6 2m14-10L15 20l-7-7m14-10L8 13"/></svg></a>
+      <a href="javascript:void(0)" aria-label="YouTube" data-social="youtube" hidden><img loading="lazy" decoding="async" src="assets/img/youtube-light.2w-mdy2twk3f0.svg" alt=""></a>
+    </div>
+
+    <p class="desc" data-i18n="footerDesc">Africa Academy program - An interactive online program accessible wherever you are, providing you with the opportunity to acquire Islamic knowledge based on the essential principles of Islam, as derived from the Quran, the Sunnah, and the understanding of the pious predecessors.</p>
+
+    <div class="footer-top">
+      <div class="about-column">
+        <h3 data-i18n="aboutEyebrow">About Africa Academy</h3>
+        <ul class="about-links">
+          <li><a href="#hero" onclick="goHome(); return false;" data-i18n="navHome">Home</a></li>
+          <li><a href="javascript:void(0)" onclick="openVision()" data-i18n="footerVision">Vision &amp; Mission</a></li>
+          <li><a href="javascript:void(0)" onclick="openAcademyProfile()" data-i18n="footerProfile">Academy Profile</a></li>
+          <li><a href="javascript:void(0)" onclick="openCurriculum()" data-i18n="footerCurriculum">Curriculum</a></li>
+        </ul>
+      </div>
+
+      <div class="about-column footer-second-column">
+        <h3 class="footer-heading-spacer" aria-hidden="true">&nbsp;</h3>
+        <ul class="about-links">
+          <li><a href="javascript:void(0)" onclick="openSchedule(); return false;" data-i18n="footerSchedule">Schedule</a></li>
+          <li><a href="javascript:void(0)" onclick="openFaculty()" data-i18n="navFaculty">Faculty Members</a></li>
+          <li><a href="javascript:void(0)" onclick="openKnowledgeSeries()" data-i18n="navKnowledge">Knowledge Series</a></li>
+          <li><a href="javascript:void(0)" onclick="openRegistration()" data-i18n="navRegistration">Registration</a></li>
+        </ul>
+      </div>
+
+      <div class="more-column">
+        <h3 data-i18n="footerMoreTitle">More</h3>
+        <ul class="more-links">
+          <li><a href="javascript:void(0)" onclick="openPrivacy()" data-i18n="footerPrivacy">Privacy Policy</a></li>
+          <li><a href="javascript:void(0)" onclick="openCookies()" data-i18n="footerCookies">Cookies</a></li>
+          <li><a href="javascript:void(0)" onclick="openSitemap()" data-i18n="footerSitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+      <div class="footer-info">
+        <div class="info-item">
+          <img loading="lazy" decoding="async" class="footer-satellite-icon" src="assets/img/gps.svg" alt="" aria-hidden="true" />
+
+          <span data-i18n="satelliteInfo">Nilesat 11277V</span>
+        </div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Hotbird 11747V</span></div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Symbol Rate 27.500</span></div>
+      </div>
+
+      <div class="footer-brand-bottom">
+        <div class="footer-logo"><svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg></div>
+        <div class="footer-copy" data-i18n="copyrightText">Africa Academy©2026</div>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <!-- ===================== FACULTY OVERLAY ===================== -->
+  <div class="detail-overlay" id="facultyOverlay">
+    <div class="login-topbar">
+      <div class="brand">
+        <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+        <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">Africa Academy</span></div>
+      </div>
+      <button class="close-x" aria-label="Close" onclick="closeDetail('facultyOverlay')">✕</button>
+    </div>
+    <div class="page-banner"><h1 data-i18n="facultyBanner">Faculty Members</h1></div>
+    <div class="detail-body">
+      <h2 class="dh" data-i18n="facultyTitle">Get to Know Our Scholars</h2>
+      <p data-i18n="facultyDesc">Our faculty consists of distinguished scholars and professors who bring a wealth of knowledge to their respective fields. Each teacher possesses the expertise necessary to provide our participants with a comprehensive understanding of their subjects. Below, you will find the short biographies of our esteemed and renowned teachers.</p>
+      <div class="faculty-list" id="facultyList"></div>
+    </div>
+   
+      <footer class="site-footer">
+    <div class="footer-brand">
+      <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+      <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">AFRICA ACADEMY</span></div>
+    </div>
+
+    <div class="social-row">
+      <a href="https://www.facebook.com/share/19M49TeUo5/" target="_blank" rel="noopener" aria-label="Facebook"><img loading="lazy" decoding="async" src="assets/img/facebook-light.08kyxycxasl37.svg" alt=""></a>
+      <a href="https://t.me/africaacademy_4th" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 3L2 11l6 2m14-10L15 20l-7-7m14-10L8 13"/></svg></a>
+      <a href="javascript:void(0)" aria-label="YouTube" data-social="youtube" hidden><img loading="lazy" decoding="async" src="assets/img/youtube-light.2w-mdy2twk3f0.svg" alt=""></a>
+    </div>
+
+    <p class="desc" data-i18n="footerDesc">Africa Academy program - An interactive online program accessible wherever you are, providing you with the opportunity to acquire Islamic knowledge based on the essential principles of Islam, as derived from the Quran, the Sunnah, and the understanding of the pious predecessors.</p>
+
+    <div class="footer-top">
+      <div class="about-column">
+        <h3 data-i18n="aboutEyebrow">About Africa Academy</h3>
+        <ul class="about-links">
+          <li><a href="#hero" onclick="goHome(); return false;" data-i18n="navHome">Home</a></li>
+          <li><a href="javascript:void(0)" onclick="openVision()" data-i18n="footerVision">Vision &amp; Mission</a></li>
+          <li><a href="javascript:void(0)" onclick="openAcademyProfile()" data-i18n="footerProfile">Academy Profile</a></li>
+          <li><a href="javascript:void(0)" onclick="openCurriculum()" data-i18n="footerCurriculum">Curriculum</a></li>
+        </ul>
+      </div>
+
+      <div class="about-column footer-second-column">
+        <h3 class="footer-heading-spacer" aria-hidden="true">&nbsp;</h3>
+        <ul class="about-links">
+          <li><a href="javascript:void(0)" onclick="openSchedule(); return false;" data-i18n="footerSchedule">Schedule</a></li>
+          <li><a href="javascript:void(0)" onclick="openFaculty()" data-i18n="navFaculty">Faculty Members</a></li>
+          <li><a href="javascript:void(0)" onclick="openKnowledgeSeries()" data-i18n="navKnowledge">Knowledge Series</a></li>
+          <li><a href="javascript:void(0)" onclick="openRegistration()" data-i18n="navRegistration">Registration</a></li>
+        </ul>
+      </div>
+
+      <div class="more-column">
+        <h3 data-i18n="footerMoreTitle">More</h3>
+        <ul class="more-links">
+          <li><a href="javascript:void(0)" onclick="openPrivacy()" data-i18n="footerPrivacy">Privacy Policy</a></li>
+          <li><a href="javascript:void(0)" onclick="openCookies()" data-i18n="footerCookies">Cookies</a></li>
+          <li><a href="javascript:void(0)" onclick="openSitemap()" data-i18n="footerSitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+      <div class="footer-info">
+        <div class="info-item">
+          <img loading="lazy" decoding="async" class="footer-satellite-icon" src="assets/img/gps.svg" alt="" aria-hidden="true" />
+
+          <span data-i18n="satelliteInfo">Nilesat 11277V</span>
+        </div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Hotbird 11747V</span></div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Symbol Rate 27.500</span></div>
+      </div>
+
+      <div class="footer-brand-bottom">
+        <div class="footer-logo"><svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg></div>
+        <div class="footer-copy" data-i18n="copyrightText">Africa Academy©2026</div>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <!-- ===================== KNOWLEDGE SERIES OVERLAY ===================== -->
+  <div class="detail-overlay" id="knowledgeSeriesOverlay">
+    <div class="login-topbar">
+      <div class="brand">
+        <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+        <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">Africa Academy</span></div>
+      </div>
+      <button class="close-x" aria-label="Close" onclick="closeDetail('knowledgeSeriesOverlay')">✕</button>
+    </div>
+    <div class="page-banner"><h1 data-i18n="knowledgeBanner">Africa Knowledge Series</h1></div>
+    <div class="detail-body">
+      <h2 class="dh" data-i18n="knowledgeTitle">Africa Knowledge Series</h2>
+
+      <!-- Content and Design -->
+      <div class="series-section">
+        <div class="section-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h6"/></svg>
+          <span data-i18n="seriesSubtitle1">Content and Design</span>
+        </div>
+        <p data-i18n="seriesText1">Featuring a modern and user-friendly design, our content incorporates vibrant colors, charts, shapes, and textures. This visually engaging design enhances the learning experience, making the content more accessible and enjoyable.</p>
+        <div class="series-video-wrap">
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+          <div class="overlay-text" data-i18n="seriesVideoText">جميع المستويات || اطلبها الآن<br>قناة زاد الفضائية</div>
+        </div>
+      </div>
+
+      <!-- Spanning four levels -->
+      <div class="series-section">
+        <p data-i18n="seriesText2">Spanning four levels, each tailored to cover the seven fundamental subjects of Aqeedah, Tafsir, Hadith, Seerah, Fiqh, Tarbiyah Islamiyah, and the Arabic Language, our book series stands as a testament to both accessibility and depth. Universally embraced, it has become a cornerstone in educational institutions worldwide.</p>
+        <h3 class="dh" data-i18n="seriesSubtitle2">Distinctive Features of the Book Series</h3>
+      </div>
+
+      <!-- About the Book Series -->
+      <div class="series-section">
+        <div class="section-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V6a2 2 0 0 1 2-2h9l5 5v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M8 8h4M8 12h6"/></svg>
+          <span data-i18n="seriesSubtitle3">About the Book Series</span>
+        </div>
+        <p data-i18n="seriesText3">Integral to the Africa Academy curriculum, these books are meticulously crafted by our esteemed scholars. They are designed to provide authentic Islamic knowledge, based on the Quran and Sunnah and presented in a contemporary and accessible format for an enriching learning journey.</p>
+        <div class="series-book-stack"><img loading="lazy" decoding="async" class="series-img" src="assets/img/books-en.webp" alt=""></div>
+      </div>
+
+      <!-- Two Formats -->
+      <div class="series-section">
+        <p data-i18n="seriesText4">Explore our series in two formats -- digital and physical. The digital series can be downloaded for free within our academy. Meanwhile, the physical books are available for purchase on our dedicated publishing website.</p>
+        <div class="series-book-spread">
+          <div class="spread-item"><img loading="lazy" decoding="async" src="assets/img/book5.webp" alt=""></div>
+          <div class="spread-item"><img loading="lazy" decoding="async" src="assets/img/aqeedah-rgba.webp" alt=""></div>
+        </div>
+        <!-- Color Blocks -->
+        <div class="series-color-grid">
+          <div class="color-block block-aqeedah" data-i18n="subjectAqeedah">Aqeedah</div>
+          <div class="color-block block-seerah" data-i18n="subjectSeerah">Seerah</div>
+          <div class="color-block block-fiqh" data-i18n="subjectFiqh">Fiqh</div>
+          <div class="color-block block-tafsir" data-i18n="subjectTafsir">Tafsir</div>
+          <div class="color-block block-hadith" data-i18n="subjectHadith">Hadith</div>
+          <div class="color-block block-tarbiyah" data-i18n="subjectTarbiyah">Tarbiyah<br>Islamiyah</div>
+          <div class="color-block block-arabic" data-i18n="subjectArabic">Arabic</div>
+        </div>
+      </div>
+    </div>
+
+      <footer class="site-footer">
+    <div class="footer-brand">
+      <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+      <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">AFRICA ACADEMY</span></div>
+    </div>
+
+    <div class="social-row">
+      <a href="https://www.facebook.com/share/19M49TeUo5/" target="_blank" rel="noopener" aria-label="Facebook"><img loading="lazy" decoding="async" src="assets/img/facebook-light.08kyxycxasl37.svg" alt=""></a>
+      <a href="https://t.me/africaacademy_4th" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 3L2 11l6 2m14-10L15 20l-7-7m14-10L8 13"/></svg></a>
+      <a href="javascript:void(0)" aria-label="YouTube" data-social="youtube" hidden><img loading="lazy" decoding="async" src="assets/img/youtube-light.2w-mdy2twk3f0.svg" alt=""></a>
+    </div>
+
+    <p class="desc" data-i18n="footerDesc">Africa Academy program - An interactive online program accessible wherever you are, providing you with the opportunity to acquire Islamic knowledge based on the essential principles of Islam, as derived from the Quran, the Sunnah, and the understanding of the pious predecessors.</p>
+
+    <div class="footer-top">
+      <div class="about-column">
+        <h3 data-i18n="aboutEyebrow">About Africa Academy</h3>
+        <ul class="about-links">
+          <li><a href="#hero" onclick="goHome(); return false;" data-i18n="navHome">Home</a></li>
+          <li><a href="javascript:void(0)" onclick="openVision()" data-i18n="footerVision">Vision &amp; Mission</a></li>
+          <li><a href="javascript:void(0)" onclick="openAcademyProfile()" data-i18n="footerProfile">Academy Profile</a></li>
+          <li><a href="javascript:void(0)" onclick="openCurriculum()" data-i18n="footerCurriculum">Curriculum</a></li>
+        </ul>
+      </div>
+
+      <div class="about-column footer-second-column">
+        <h3 class="footer-heading-spacer" aria-hidden="true">&nbsp;</h3>
+        <ul class="about-links">
+          <li><a href="javascript:void(0)" onclick="openSchedule(); return false;" data-i18n="footerSchedule">Schedule</a></li>
+          <li><a href="javascript:void(0)" onclick="openFaculty()" data-i18n="navFaculty">Faculty Members</a></li>
+          <li><a href="javascript:void(0)" onclick="openKnowledgeSeries()" data-i18n="navKnowledge">Knowledge Series</a></li>
+          <li><a href="javascript:void(0)" onclick="openRegistration()" data-i18n="navRegistration">Registration</a></li>
+        </ul>
+      </div>
+
+      <div class="more-column">
+        <h3 data-i18n="footerMoreTitle">More</h3>
+        <ul class="more-links">
+          <li><a href="javascript:void(0)" onclick="openPrivacy()" data-i18n="footerPrivacy">Privacy Policy</a></li>
+          <li><a href="javascript:void(0)" onclick="openCookies()" data-i18n="footerCookies">Cookies</a></li>
+          <li><a href="javascript:void(0)" onclick="openSitemap()" data-i18n="footerSitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+      <div class="footer-info">
+        <div class="info-item">
+          <img loading="lazy" decoding="async" class="footer-satellite-icon" src="assets/img/gps.svg" alt="" aria-hidden="true" />
+
+          <span data-i18n="satelliteInfo">Nilesat 11277V</span>
+        </div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Hotbird 11747V</span></div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Symbol Rate 27.500</span></div>
+      </div>
+
+      <div class="footer-brand-bottom">
+        <div class="footer-logo"><svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg></div>
+        <div class="footer-copy" data-i18n="copyrightText">Africa Academy©2026</div>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <!-- ===================== REGISTRATION OVERLAY ===================== -->
+  <div class="detail-overlay" id="registrationOverlay">
+    <div class="login-topbar">
+      <div class="brand">
+        <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+        <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">Africa Academy</span></div>
+      </div>
+      <button class="close-x" aria-label="Close" onclick="closeDetail('registrationOverlay')">✕</button>
+    </div>
+    <div class="page-banner"><h1 data-i18n="regBanner">Admission &amp; Registration</h1></div>
+    <div class="detail-body">
+      <h2 class="dh" data-i18n="regTitle">Admission &amp; Registration</h2>
+      <p data-i18n="regDesc">Through a simplified registration procedure, aspiring participants can easily become part of Africa Academy and embark on their educational journey. Below are the steps involved in the admission process.</p>
+
+      <!-- Steps -->
+      <div class="reg-step-wrap">
+        <!-- Step 01 -->
+        <div class="reg-step-card">
+          <div class="step-num">01</div>
+          <div class="step-icon"><img loading="lazy" decoding="async" src="assets/img/document-text.0ll8ytsmoulmo.svg" alt=""></div>
+          <h4 data-i18n="regStep1Title">Registration</h4>
+          <p data-i18n="regStep1Desc">Complete the registration form on our website during the designated registration period. During registration, you will have to select the language in which you want to study at Africa Academy.</p>
+        </div>
+        <div class="reg-step-connector"></div>
+
+        <!-- Step 02 -->
+        <div class="reg-step-card">
+          <div class="step-num">02</div>
+          <div class="step-icon"><img loading="lazy" decoding="async" src="assets/img/e-learning.1qhujjwdtsyp9.svg" alt=""></div>
+          <h4 data-i18n="regStep2Title">Confirmation</h4>
+          <p data-i18n="regStep2Desc">After submitting the registration form, you will receive a confirmation email. It is important to confirm the email to officially activate your participant account.</p>
+        </div>
+        <div class="reg-step-connector"></div>
+
+        <!-- Step 03 -->
+        <div class="reg-step-card">
+          <div class="step-num">03</div>
+          <div class="step-icon"><img loading="lazy" decoding="async" src="assets/img/man.2ls4ay88wzw1z.svg" alt=""></div>
+          <h4 data-i18n="regStep3Title">Account Activation</h4>
+          <p data-i18n="regStep3Desc">By confirming the email, your participant account is officially activated. You can now log in and access resources such as books and study materials while awaiting the start of the semester.</p>
+        </div>
+      </div>
+
+      <!-- Dates -->
+      <h2 class="dh" data-i18n="regDatesTitle">Beginning and End of Registration</h2>
+      <p class="reg-note" id="regNote" hidden></p>
+      <div class="reg-dates-grid">
+        <div class="reg-date-card">
+          <div class="date-icon"><img loading="lazy" decoding="async" src="assets/img/start-period.2rtqzwwnxiu8l.svg" alt=""></div>
+          <div>
+            <div class="date-label" data-i18n="regStartLabel">Start of Registration Period</div>
+            <div class="date-hijri" id="rcStartH">14 Sha'ban 1447</div>
+            <div class="date-greg" id="rcStartG">01 February 2026</div>
+          </div>
+        </div>
+        <div class="reg-date-card">
+          <div class="date-icon"><img loading="lazy" decoding="async" src="assets/img/end-period.0fg9l86n70yy_.svg" alt=""></div>
+          <div>
+            <div class="date-label" data-i18n="regDeadlineLabel">Deadline for Registration</div>
+            <div class="date-hijri" id="rcEndH">18 Safar 1448</div>
+            <div class="date-greg" id="rcEndG">02 August 2026</div>
+          </div>
+        </div>
+        <div class="reg-date-card">
+          <div class="date-icon"><img loading="lazy" decoding="async" src="assets/img/date.025smgx6o1x61.svg" alt=""></div>
+          <div>
+            <div class="date-label" data-i18n="regSemesterLabel">Start of New Semester</div>
+            <div class="date-hijri" id="rcSemH">10 Rabi al-Awwal 1448</div>
+            <div class="date-greg" id="rcSemG">23 August 2026</div>
+          </div>
+        </div>
+      </div>
+      <button class="login-btn reg-now" type="button" onclick="openSignup()" data-i18n="regNow">Register now</button>
+    </div>
+  
+      <footer class="site-footer">
+    <div class="footer-brand">
+      <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+      <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">AFRICA ACADEMY</span></div>
+    </div>
+
+    <div class="social-row">
+      <a href="https://www.facebook.com/share/19M49TeUo5/" target="_blank" rel="noopener" aria-label="Facebook"><img loading="lazy" decoding="async" src="assets/img/facebook-light.08kyxycxasl37.svg" alt=""></a>
+      <a href="https://t.me/africaacademy_4th" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 3L2 11l6 2m14-10L15 20l-7-7m14-10L8 13"/></svg></a>
+      <a href="javascript:void(0)" aria-label="YouTube" data-social="youtube" hidden><img loading="lazy" decoding="async" src="assets/img/youtube-light.2w-mdy2twk3f0.svg" alt=""></a>
+    </div>
+
+    <p class="desc" data-i18n="footerDesc">Africa Academy program - An interactive online program accessible wherever you are, providing you with the opportunity to acquire Islamic knowledge based on the essential principles of Islam, as derived from the Quran, the Sunnah, and the understanding of the pious predecessors.</p>
+
+    <div class="footer-top">
+      <div class="about-column">
+        <h3 data-i18n="aboutEyebrow">About Africa Academy</h3>
+        <ul class="about-links">
+          <li><a href="#hero" onclick="goHome(); return false;" data-i18n="navHome">Home</a></li>
+          <li><a href="javascript:void(0)" onclick="openVision()" data-i18n="footerVision">Vision &amp; Mission</a></li>
+          <li><a href="javascript:void(0)" onclick="openAcademyProfile()" data-i18n="footerProfile">Academy Profile</a></li>
+          <li><a href="javascript:void(0)" onclick="openCurriculum()" data-i18n="footerCurriculum">Curriculum</a></li>
+        </ul>
+      </div>
+
+      <div class="about-column footer-second-column">
+        <h3 class="footer-heading-spacer" aria-hidden="true">&nbsp;</h3>
+        <ul class="about-links">
+          <li><a href="javascript:void(0)" onclick="openSchedule(); return false;" data-i18n="footerSchedule">Schedule</a></li>
+          <li><a href="javascript:void(0)" onclick="openFaculty()" data-i18n="navFaculty">Faculty Members</a></li>
+          <li><a href="javascript:void(0)" onclick="openKnowledgeSeries()" data-i18n="navKnowledge">Knowledge Series</a></li>
+          <li><a href="javascript:void(0)" onclick="openRegistration()" data-i18n="navRegistration">Registration</a></li>
+        </ul>
+      </div>
+
+      <div class="more-column">
+        <h3 data-i18n="footerMoreTitle">More</h3>
+        <ul class="more-links">
+          <li><a href="javascript:void(0)" onclick="openPrivacy()" data-i18n="footerPrivacy">Privacy Policy</a></li>
+          <li><a href="javascript:void(0)" onclick="openCookies()" data-i18n="footerCookies">Cookies</a></li>
+          <li><a href="javascript:void(0)" onclick="openSitemap()" data-i18n="footerSitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+      <div class="footer-info">
+        <div class="info-item">
+          <img loading="lazy" decoding="async" class="footer-satellite-icon" src="assets/img/gps.svg" alt="" aria-hidden="true" />
+
+          <span data-i18n="satelliteInfo">Nilesat 11277V</span>
+        </div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Hotbird 11747V</span></div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Symbol Rate 27.500</span></div>
+      </div>
+
+      <div class="footer-brand-bottom">
+        <div class="footer-logo"><svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg></div>
+        <div class="footer-copy" data-i18n="copyrightText">Africa Academy©2026</div>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <!-- ===================== CURRICULUM DETAIL PAGE ===================== -->
+  <div class="detail-overlay" id="curriculumOverlay">
+    <div class="login-topbar">
+      <div class="brand">
+        <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+        <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">Africa Academy</span></div>
+      </div>
+      <button class="close-x" aria-label="Close" onclick="closeDetail('curriculumOverlay')">✕</button>
+    </div>
+    <div class="page-banner"><h1 data-i18n="curBanner">Curriculum</h1></div>
+    <div class="detail-body">
+      <h2 class="dh" data-i18n="curBanner">Curriculum</h2>
+      <p data-i18n="apP1">The Prophet ﷺ emphasized the significance of seeking knowledge when he said: 'Seeking knowledge is an obligation upon every Muslim' (Sunan ibn Majah). Inspired by this obligation, we established Africa Academy with the belief that every Muslim should have access to authentic and essential Islamic knowledge. At Africa Academy, we understand that seeking Islamic knowledge can be challenging for many due to various limitations, such as a lack of access to qualified scholars, time constraints and geographical barriers. With our online educational platform, we aim to remove these barriers and provide an engaging learning experience that can be accessed from anywhere in the world. We consider seeking Islamic knowledge not only an obligation but a privilege as well. It is a journey that is both rewarding and enriching, and we feel honoured to be a part of that journey for Muslims worldwide.</p>
+    </div>
+    <div class="curriculum-timeline" id="curriculumTimeline"></div>
+<footer class="site-footer">
+    <div class="footer-brand">
+      <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+      <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">AFRICA ACADEMY</span></div>
+    </div>
+
+    <div class="social-row">
+      <a href="https://www.facebook.com/share/19M49TeUo5/" target="_blank" rel="noopener" aria-label="Facebook"><img loading="lazy" decoding="async" src="assets/img/facebook-light.08kyxycxasl37.svg" alt=""></a>
+      <a href="https://t.me/africaacademy_4th" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 3L2 11l6 2m14-10L15 20l-7-7m14-10L8 13"/></svg></a>
+      <a href="javascript:void(0)" aria-label="YouTube" data-social="youtube" hidden><img loading="lazy" decoding="async" src="assets/img/youtube-light.2w-mdy2twk3f0.svg" alt=""></a>
+    </div>
+
+    <p class="desc" data-i18n="footerDesc">Africa Academy program - An interactive online program accessible wherever you are, providing you with the opportunity to acquire Islamic knowledge based on the essential principles of Islam, as derived from the Quran, the Sunnah, and the understanding of the pious predecessors.</p>
+
+    <div class="footer-top">
+      <div class="about-column">
+        <h3 data-i18n="aboutEyebrow">About Africa Academy</h3>
+        <ul class="about-links">
+          <li><a href="#hero" onclick="goHome(); return false;" data-i18n="navHome">Home</a></li>
+          <li><a href="javascript:void(0)" onclick="openVision()" data-i18n="footerVision">Vision &amp; Mission</a></li>
+          <li><a href="javascript:void(0)" onclick="openAcademyProfile()" data-i18n="footerProfile">Academy Profile</a></li>
+          <li><a href="javascript:void(0)" onclick="openCurriculum()" data-i18n="footerCurriculum">Curriculum</a></li>
+        </ul>
+      </div>
+
+      <div class="about-column footer-second-column">
+        <h3 class="footer-heading-spacer" aria-hidden="true">&nbsp;</h3>
+        <ul class="about-links">
+          <li><a href="javascript:void(0)" onclick="openSchedule(); return false;" data-i18n="footerSchedule">Schedule</a></li>
+          <li><a href="javascript:void(0)" onclick="openFaculty()" data-i18n="navFaculty">Faculty Members</a></li>
+          <li><a href="javascript:void(0)" onclick="openKnowledgeSeries()" data-i18n="navKnowledge">Knowledge Series</a></li>
+          <li><a href="javascript:void(0)" onclick="openRegistration()" data-i18n="navRegistration">Registration</a></li>
+        </ul>
+      </div>
+
+      <div class="more-column">
+        <h3 data-i18n="footerMoreTitle">More</h3>
+        <ul class="more-links">
+          <li><a href="javascript:void(0)" onclick="openPrivacy()" data-i18n="footerPrivacy">Privacy Policy</a></li>
+          <li><a href="javascript:void(0)" onclick="openCookies()" data-i18n="footerCookies">Cookies</a></li>
+          <li><a href="javascript:void(0)" onclick="openSitemap()" data-i18n="footerSitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+      <div class="footer-info">
+        <div class="info-item">
+          <img loading="lazy" decoding="async" class="footer-satellite-icon" src="assets/img/gps.svg" alt="" aria-hidden="true" />
+
+          <span data-i18n="satelliteInfo">Nilesat 11277V</span>
+        </div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Hotbird 11747V</span></div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Symbol Rate 27.500</span></div>
+      </div>
+
+      <div class="footer-brand-bottom">
+        <div class="footer-logo"><svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg></div>
+        <div class="footer-copy" data-i18n="copyrightText">Africa Academy©2026</div>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <!-- ===================== SCHEDULE OVERLAY ===================== -->
+  <div class="detail-overlay" id="scheduleOverlay">
+    <div class="login-topbar">
+      <div class="brand">
+        <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+        <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">Africa Academy</span></div>
+      </div>
+      <button class="close-x" aria-label="Close" onclick="closeDetail('scheduleOverlay')">✕</button>
+    </div>
+
+    <div class="page-banner"><h1 data-i18n="scheduleBanner">Academic Calendar</h1></div>
+
+    <div class="detail-body" id="scheduleBody">
+      <p data-i18n="scheduleDesc" style="margin-bottom:30px;">Explore the Academic Calendar below for vital information on study period start dates and exam periods, ensuring you stay updated on crucial dates for a successful academic journey.</p>
+
+      <!-- Current Semester -->
+      <h2 class="dh" data-i18n="currentSemester">Current Semester</h2>
+
+      <!-- Registration Period -->
+      <div class="schedule-period">
+        <div class="period-label" data-i18n="registrationPeriod">Registration Period</div>
+        <div class="period-dates">
+          <span data-cal="registration.start">13 Shaban 1447 – 01 February 2026</span>
+          <span> – </span>
+          <span data-cal="registration.end">12 Safar 1448 – 26 July 2026</span>
+        </div>
+      </div>
+
+      <!-- Study Period -->
+      <div class="schedule-period">
+        <div class="period-label" data-i18n="studyPeriod">Study Period</div>
+        <div class="period-dates">
+          <span data-cal="studyPeriod.start">10 Rabee al-Awwal 1448 – 23 August 2026</span>
+          <span> – </span>
+          <span data-cal="studyPeriod.end">25 Jumada ath-Thani 1448 – 05 December 2026</span>
+        </div>
+      </div>
+
+      <!-- Interactive Exams -->
+      <div class="schedule-period">
+        <div class="period-label" data-i18n="interactiveExams">Interactive Exams</div>
+        <div class="period-dates">
+          <span data-cal="interactiveExams.start">10 Jumada ath-Thani 1448 – 20 November 2026</span>
+          <span> – </span>
+          <span data-cal="interactiveExams.end">24 Jumada ath-Thani 1448 – 04 December 2026</span>
+        </div>
+      </div>
+
+      <!-- Supplementary Exams -->
+      <div class="schedule-period">
+        <div class="period-label" data-i18n="supplementaryExams">Supplementary Exams</div>
+        <div class="period-dates">
+          <span data-cal="supplementaryExams.start">25 Jumada ath-Thani 1448 – 05 December 2026</span>
+          <span> – </span>
+          <span data-cal="supplementaryExams.end">1 Rajab 1448 – 11 December 2026</span>
+        </div>
+      </div>
+
+      <!-- Start of Next Study Period -->
+      <div class="schedule-period" style="margin-bottom:30px;">
+        <div class="period-label" data-i18n="startNextStudy">Start of Next Study Period</div>
+        <div class="period-dates">
+          <span data-cal="nextStudyStart" data-cal-num="1">24/01/2027 – 1448/08/16</span>
+        </div>
+      </div>
+
+      <!-- Exam Note -->
+      <div class="verse-block" style="margin-bottom:30px;">
+        <span data-i18n="examNote">The final interactive exams in the program will start on Friday at 8:00 AM (Umm Al-Qura time) and will continue for 14 days.</span>
+      </div>
+
+      <!-- Table -->
+      <h3 class="dh" style="margin-top:10px;">Detailed Schedule</h3>
+      <div class="schedule-table-wrap">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th data-i18n="scheduleTableHeaders">Event</th>
+              <th data-i18n="scheduleTableHeaders">Date</th>
+              <th data-i18n="scheduleTableHeaders">Hijri Date</th>
+            </tr>
+          </thead>
+          <tbody id="scheduleTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+
+      <footer class="site-footer">
+    <div class="footer-brand">
+      <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+      <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">AFRICA ACADEMY</span></div>
+    </div>
+
+    <div class="social-row">
+      <a href="https://www.facebook.com/share/19M49TeUo5/" target="_blank" rel="noopener" aria-label="Facebook"><img loading="lazy" decoding="async" src="assets/img/facebook-light.08kyxycxasl37.svg" alt=""></a>
+      <a href="https://t.me/africaacademy_4th" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 3L2 11l6 2m14-10L15 20l-7-7m14-10L8 13"/></svg></a>
+      <a href="javascript:void(0)" aria-label="YouTube" data-social="youtube" hidden><img loading="lazy" decoding="async" src="assets/img/youtube-light.2w-mdy2twk3f0.svg" alt=""></a>
+    </div>
+
+    <p class="desc" data-i18n="footerDesc">Africa Academy program - An interactive online program accessible wherever you are, providing you with the opportunity to acquire Islamic knowledge based on the essential principles of Islam, as derived from the Quran, the Sunnah, and the understanding of the pious predecessors.</p>
+
+    <div class="footer-top">
+      <div class="about-column">
+        <h3 data-i18n="aboutEyebrow">About Africa Academy</h3>
+        <ul class="about-links">
+          <li><a href="#hero" onclick="goHome(); return false;" data-i18n="navHome">Home</a></li>
+          <li><a href="javascript:void(0)" onclick="openVision()" data-i18n="footerVision">Vision &amp; Mission</a></li>
+          <li><a href="javascript:void(0)" onclick="openAcademyProfile()" data-i18n="footerProfile">Academy Profile</a></li>
+          <li><a href="javascript:void(0)" onclick="openCurriculum()" data-i18n="footerCurriculum">Curriculum</a></li>
+        </ul>
+      </div>
+
+      <div class="about-column footer-second-column">
+        <h3 class="footer-heading-spacer" aria-hidden="true">&nbsp;</h3>
+        <ul class="about-links">
+          <li><a href="javascript:void(0)" onclick="openSchedule(); return false;" data-i18n="footerSchedule">Schedule</a></li>
+          <li><a href="javascript:void(0)" onclick="openFaculty()" data-i18n="navFaculty">Faculty Members</a></li>
+          <li><a href="javascript:void(0)" onclick="openKnowledgeSeries()" data-i18n="navKnowledge">Knowledge Series</a></li>
+          <li><a href="javascript:void(0)" onclick="openRegistration()" data-i18n="navRegistration">Registration</a></li>
+        </ul>
+      </div>
+
+      <div class="more-column">
+        <h3 data-i18n="footerMoreTitle">More</h3>
+        <ul class="more-links">
+          <li><a href="javascript:void(0)" onclick="openPrivacy()" data-i18n="footerPrivacy">Privacy Policy</a></li>
+          <li><a href="javascript:void(0)" onclick="openCookies()" data-i18n="footerCookies">Cookies</a></li>
+          <li><a href="javascript:void(0)" onclick="openSitemap()" data-i18n="footerSitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+      <div class="footer-info">
+        <div class="info-item">
+          <img loading="lazy" decoding="async" class="footer-satellite-icon" src="assets/img/gps.svg" alt="" aria-hidden="true" />
+
+          <span data-i18n="satelliteInfo">Nilesat 11277V</span>
+        </div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Hotbird 11747V</span></div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Symbol Rate 27.500</span></div>
+      </div>
+
+      <div class="footer-brand-bottom">
+        <div class="footer-logo"><svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg></div>
+        <div class="footer-copy" data-i18n="copyrightText">Africa Academy©2026</div>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <h1 data-i18n="heroTitle">Africa Academy Program</h1>
+    <h2 data-i18n="heroSubtitle">Learn the Basics of Islam</h2>
+    <p data-i18n="heroDesc">Embark on a 2-year learning journey with Africa Academy's free online program. Learn the core principles, beliefs, and teachings of Islam taught by renowned scholars, all from the comfort of your own home.</p>
+  </section>
+
+  <!-- ===================== STATS CARD ===================== -->
+  <div class="stats-card">
+    <div class="stat-row">
+      <div class="stat-label"><img loading="lazy" decoding="async" src="assets/img/calendar-lines-pen-2.0drv5r2_flc1y.svg" alt=""><span data-i18n="statDuration">Program Duration</span></div>
+      <div class="stat-value" data-i18n="statDurationVal">4 semesters (2 years)</div>
+    </div>
+    <div class="stat-row">
+      <div class="stat-label"><img loading="lazy" decoding="async" src="assets/img/date.025smgx6o1x61.svg" alt=""><span data-i18n="statSemLen">Semester Length</span></div>
+      <div class="stat-value" data-i18n="statSemLenVal">12 weeks</div>
+    </div>
+    <div class="stat-row">
+      <div class="stat-label"><img loading="lazy" decoding="async" src="assets/img/laptop-mobile.2nhhq5tqf3t5_.svg" alt=""><span data-i18n="statOnline">Online</span></div>
+      <div class="stat-value" data-i18n="statOnlineVal">Free</div>
+    </div>
+    <div class="stat-row">
+      <div class="stat-label"><img loading="lazy" decoding="async" src="assets/img/time.0n_g4xqm2spem.svg" alt=""><span data-i18n="statHours">15 Hours</span></div>
+      <div class="stat-value" data-i18n="statHoursVal">Per Week</div>
+    </div>
+    <div class="stat-row">
+      <div class="stat-label"><img loading="lazy" decoding="async" src="assets/img/start-period.2rtqzwwnxiu8l.svg" alt=""><span data-i18n="statNext">Start of Next Semester</span></div>
+      <div class="stat-value" id="statNextValue">23 August</div>
+    </div>
+    <div class="stat-row">
+      <div class="stat-label"><img loading="lazy" decoding="async" src="assets/img/vuesax-linear-calendar-edit.3cde3m8_t66ah.svg" alt=""><span id="statRegLabel">Registration starts in</span></div>
+      <div class="stat-value" id="statRegValue">184 Days</div>
+    </div>
+  </div>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about-section" id="about">
+    <div class="eyebrow">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l14 8-14 8V4z"/></svg>
+      <span data-i18n="aboutEyebrow">About Africa Academy</span>
+    </div>
+    <p data-i18n="aboutDesc">Africa Academy is an online platform that provides high-quality Islamic education to students all over the continent. Authentic Islamic knowledge based on the Quran and Sunnah, in accordance with the understanding of the pious predecessors.</p>
+    <a class="find-more" href="javascript:void(0)" onclick="openAboutAfrica()"><span data-i18n="findMore">Find out more</span> →</a>
+    <div class="video-thumb">
+      <div class="play-circle"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
+      <div class="video-caption">
+        <span class="know" data-i18n="videoKnow">Know More</span>
+        <span class="about" onclick="openAboutAfrica()" data-i18n="videoAbout">About Africa Academy</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROGRAM CAROUSEL ===================== -->
+  <section class="program-section" id="program">
+    <div class="eyebrow">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l14 8-14 8V4z"/></svg>
+      <span data-i18n="programEyebrow">The Program</span>
+    </div>
+    <p data-i18n="programDesc">Africa Academy provides a comprehensive Islamic curriculum consisting of seven core subjects, designed to foster a deeper understanding of Islam. Swipe to explore each one.</p>
+    <div class="carousel-nav">
+      <button id="prevBtn" onclick="slide(-1)" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <button id="nextBtn" onclick="slide(1)" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+    <div class="subject-viewport" id="subjectViewport">
+      <div class="subject-track animate" id="subjectTrack"></div>
+    </div>
+    <div class="dots" id="subjectDots"></div>
+  </section>
+
+  <!-- ===================== HADITH BANNER ===================== -->
+  <div class="hadith-banner">
+    <h3 data-i18n="bannerHeading">The Messenger of Allah ﷺ said:</h3>
+    <p class="quote" data-i18n="bannerQuote">Whoever travels a path in search of knowledge, Allah will make easy for him a path to Paradise.</p>
+    <p class="source" data-i18n="bannerSource">Sahih Muslim.</p>
+  </div>
+
+  <!-- ===================== STEPS ===================== -->
+  <section class="steps-section" id="steps">
+    <div class="step-card">
+      <div class="step-inner">
+        <div>
+          <div class="step-icon"><img loading="lazy" decoding="async" src="assets/img/languages.2nsk42-n6zibo.svg" alt=""></div>
+          <h4 data-i18n="step1Title">Select a Language and Register</h4>
+          <p data-i18n="step1Desc">Register and select your preferred language for the program.</p>
+        </div>
+        <div class="step-num">01</div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-inner">
+        <div class="step-num">02</div>
+        <div>
+          <div class="step-icon"><img loading="lazy" decoding="async" src="assets/img/books.3-eqfx5ye9xc0.svg" alt=""></div>
+          <h4 data-i18n="step2Title">Get Resources</h4>
+          <p data-i18n="step2Desc">Access program resources while you wait for the semester to begin.</p>
+        </div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-inner">
+        <div>
+          <div class="step-icon"><img loading="lazy" decoding="async" src="assets/img/online%20learning.0_oa5hqa26uze.svg" alt=""></div>
+          <h4 data-i18n="step3Title">Participate and Collaborate Weekly</h4>
+          <p data-i18n="step3Desc">Participate in lectures, forums, and weekly assessments throughout the semester.</p>
+        </div>
+        <div class="step-num">03</div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-inner">
+        <div class="step-num">04</div>
+        <div>
+          <div class="step-icon"><img loading="lazy" decoding="async" src="assets/img/pass%20exam.28kw9_t6q47ok.svg" alt=""></div>
+          <h4 data-i18n="step4Title">Take Final Exams</h4>
+          <p data-i18n="step4Desc">Progress through the program by passing final exams each semester.</p>
+        </div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-inner">
+        <div>
+          <div class="step-icon"><img loading="lazy" decoding="async" src="assets/img/certificate.0ixb01_ktes1z.svg" alt=""></div>
+          <h4 data-i18n="step5Title">Get the Certificate</h4>
+          <p data-i18n="step5Desc">Earn a Certificate of Completion upon successfully finishing all four semesters.</p>
+        </div>
+        <div class="step-num">05</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="testimonial-section" id="testimonials">
+    <h2 data-i18n="testimonialsHeading">Testimonials</h2>
+    <div id="testimonialWrap"></div>
+    <div class="t-dots" id="testimonialDots"></div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="faq-section" id="faq">
+    <div class="eyebrow">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l14 8-14 8V4z"/></svg>
+      <span data-i18n="faqEyebrow">FAQ</span>
+    </div>
+    <div id="faqList"></div>
+  </section>
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg>
+      <div class="names"><span class="ar-name">برنامج أكاديمية افريقيا</span><span class="en-name">AFRICA ACADEMY</span></div>
+    </div>
+
+    <div class="social-row">
+      <a href="https://www.facebook.com/share/19M49TeUo5/" target="_blank" rel="noopener" aria-label="Facebook"><img loading="lazy" decoding="async" src="assets/img/facebook-light.08kyxycxasl37.svg" alt=""></a>
+      <a href="https://t.me/africaacademy_4th" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 3L2 11l6 2m14-10L15 20l-7-7m14-10L8 13"/></svg></a>
+      <a href="javascript:void(0)" aria-label="YouTube" data-social="youtube" hidden><img loading="lazy" decoding="async" src="assets/img/youtube-light.2w-mdy2twk3f0.svg" alt=""></a>
+    </div>
+
+    <p class="desc" data-i18n="footerDesc">Africa Academy program - An interactive online program accessible wherever you are, providing you with the opportunity to acquire Islamic knowledge based on the essential principles of Islam, as derived from the Quran, the Sunnah, and the understanding of the pious predecessors.</p>
+
+    <div class="footer-top">
+      <div class="about-column">
+        <h3 data-i18n="aboutEyebrow">About Africa Academy</h3>
+        <ul class="about-links">
+          <li><a href="#hero" onclick="goHome(); return false;" data-i18n="navHome">Home</a></li>
+          <li><a href="javascript:void(0)" onclick="openVision()" data-i18n="footerVision">Vision &amp; Mission</a></li>
+          <li><a href="javascript:void(0)" onclick="openAcademyProfile()" data-i18n="footerProfile">Academy Profile</a></li>
+          <li><a href="javascript:void(0)" onclick="openCurriculum()" data-i18n="footerCurriculum">Curriculum</a></li>
+        </ul>
+      </div>
+
+      <div class="about-column footer-second-column">
+        <h3 class="footer-heading-spacer" aria-hidden="true">&nbsp;</h3>
+        <ul class="about-links">
+          <li><a href="javascript:void(0)" onclick="openSchedule(); return false;" data-i18n="footerSchedule">Schedule</a></li>
+          <li><a href="javascript:void(0)" onclick="openFaculty()" data-i18n="navFaculty">Faculty Members</a></li>
+          <li><a href="javascript:void(0)" onclick="openKnowledgeSeries()" data-i18n="navKnowledge">Knowledge Series</a></li>
+          <li><a href="javascript:void(0)" onclick="openRegistration()" data-i18n="navRegistration">Registration</a></li>
+        </ul>
+      </div>
+
+      <div class="more-column">
+        <h3 data-i18n="footerMoreTitle">More</h3>
+        <ul class="more-links">
+          <li><a href="javascript:void(0)" onclick="openPrivacy()" data-i18n="footerPrivacy">Privacy Policy</a></li>
+          <li><a href="javascript:void(0)" onclick="openCookies()" data-i18n="footerCookies">Cookies</a></li>
+          <li><a href="javascript:void(0)" onclick="openSitemap()" data-i18n="footerSitemap">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+      <div class="footer-info">
+        <div class="info-item">
+          <img loading="lazy" decoding="async" class="footer-satellite-icon" src="assets/img/gps.svg" alt="" aria-hidden="true" />
+          <span data-i18n="satelliteInfo">Nilesat 11277V</span>
+        </div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Hotbird 11747V</span></div>
+        <div class="info-separator"></div>
+        <div class="info-item"><span>Symbol Rate 27.500</span></div>
+      </div>
+
+      <div class="footer-brand-bottom">
+        <div class="footer-logo"><svg viewBox="0 0 100 100"><use href="#logoIcon"/></svg></div>
+        <div class="footer-copy" data-i18n="copyrightText">Africa Academy©2026</div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<!-- ===================== BIO MODAL (FACULTY) ===================== -->
+<div class="bio-overlay" id="bioOverlay" role="dialog" aria-modal="true" aria-label="Biography">
+  <div class="bio-card">
+    <button class="bio-close" onclick="closeBio()" aria-label="Close">✕</button>
+    <img loading="lazy" decoding="async" class="bio-avatar" id="bioAvatar" src="" alt="">
+    <span class="bio-shaykh" id="bioShaykh">Shaykh</span>
+    <h4 class="bio-name" id="bioName">Name</h4>
+    <div class="bio-tag" id="bioTag">Subject</div>
+    <div class="bio-text" id="bioText">Biography goes here.</div>
+  </div>
+</div>
+
+<div id="cookieBar" class="cookie-bar" role="region" aria-label="Cookies" hidden>
+  <p><span data-i18n="cookieText">We use necessary cookies to make this site work, and optional cookies to remember your language. </span><a href="javascript:void(0)" onclick="openCookies()" data-i18n="footerCookies">Cookies</a></p>
+  <div class="cookie-actions">
+    <button type="button" class="ck-btn ck-ghost" onclick="setConsent('necessary')" data-i18n="cookieNecessary">Necessary only</button>
+    <button type="button" class="ck-btn" onclick="setConsent('all')" data-i18n="cookieAccept">Accept all</button>
+  </div>
+</div>
+
+
+<script src="js/config.js"></script>
+<script src="js/i18n/index.js"></script>
+<script src="js/i18n/en.js"></script>
+<script src="js/i18n/ar.js"></script>
+<script src="js/i18n/am.js"></script>
+<script src="js/i18n/signup-wizard.js"></script>
+<script src="js/i18n/api.js"></script>
+<script src="js/api.js"></script>
+<script src="js/core.js"></script>
+<script src="js/sections.js"></script>
+<script src="js/widgets.js"></script>
+<script src="js/login-support.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/signup.js"></script>
+<script src="js/policies.js"></script>
+<script src="js/calendar.js"></script>
+<script src="js/site.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

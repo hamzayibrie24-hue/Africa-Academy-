@@ -1,0 +1,8 @@
+<svg id="vuesax_linear_teacher" data-name="vuesax/linear/teacher" xmlns="http://www.w3.org/2000/svg" width="45.551" height="45.551" viewBox="0 0 45.551 45.551">
+  <g id="teacher">
+    <path id="Vector" d="M14.173,1.008,2.747,8.467a6.047,6.047,0,0,0,0,10.135l11.426,7.459a7.421,7.421,0,0,0,7.478,0L33.019,18.6a6.047,6.047,0,0,0,0-10.116L21.651,1.027A7.377,7.377,0,0,0,14.173,1.008Z" transform="translate(4.901 3.793)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <path id="Vector-2" data-name="Vector" d="M.019,0,0,8.9a6.475,6.475,0,0,0,4.138,5.751l6.054,2.012a7.3,7.3,0,0,0,3.834,0l6.054-2.012A6.475,6.475,0,0,0,24.218,8.9V.095" transform="translate(10.666 24.825)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <path id="Vector-3" data-name="Vector" d="M0,11.388V0" transform="translate(40.616 17.081)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <path id="Vector-4" data-name="Vector" d="M0,0H45.551V45.551H0Z" transform="translate(45.551 45.551) rotate(180)" fill="none" opacity="0"/>
+  </g>
+</svg>

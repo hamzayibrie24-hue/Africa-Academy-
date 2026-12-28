@@ -1,0 +1,9 @@
+<svg id="vuesax_linear_book" data-name="vuesax/linear/book" xmlns="http://www.w3.org/2000/svg" width="42.833" height="42.833" viewBox="0 0 42.833 42.833">
+  <g id="book">
+    <path id="Vector" d="M35.694,25.124V3.583A3.516,3.516,0,0,0,31.821.031h-.107A33.644,33.644,0,0,0,19.1,4.261l-.3.2a1.977,1.977,0,0,1-1.892,0l-.446-.268A33.476,33.476,0,0,0,3.855.014,3.511,3.511,0,0,0,0,3.565V25.124a3.667,3.667,0,0,0,3.105,3.534l.518.071A45.854,45.854,0,0,1,16.9,33.084l.071.036a1.928,1.928,0,0,0,1.713,0A45.44,45.44,0,0,1,32,28.729l.589-.071A3.667,3.667,0,0,0,35.694,25.124Z" transform="translate(3.569 4.752)" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path id="Vector-2" data-name="Vector" d="M0,0V26.77" transform="translate(21.416 9.798)" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path id="Vector-3" data-name="Vector" d="M4.016,0H0" transform="translate(9.816 15.152)" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path id="Vector-4" data-name="Vector" d="M5.354,0H0" transform="translate(9.816 20.506)" fill="none" stroke="#5ca898" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path id="Vector-5" data-name="Vector" d="M0,0H42.833V42.833H0Z" transform="translate(42.833 42.833) rotate(180)" fill="none" opacity="0"/>
+  </g>
+</svg>
