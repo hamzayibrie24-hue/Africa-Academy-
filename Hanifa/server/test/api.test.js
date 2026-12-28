@@ -143,6 +143,17 @@ test('rate limiting stops password guessing', async () => {
 
 test('cross-site POSTs, bad bodies and unknown routes are refused', async () => {
   assert.equal((await call('POST', '/api/auth/forgot', { email: 'a@b.co' }, { headers: { Origin: 'https://evil.example' }, cookies: {} })).status, 403);
+  const proxied = createApp(loadConfig({
+    DB_PATH: ':memory:', BASE_URL: 'http://127.0.0.1', FRONTEND_ORIGINS: 'https://academy.example',
+  }));
+  await new Promise((r) => proxied.server.listen(0, '127.0.0.1', r));
+  const proxyBase = `http://127.0.0.1:${proxied.server.address().port}`;
+  const allowed = await fetch(proxyBase + '/api/auth/forgot', {
+    method: 'POST', headers: { 'Content-Type': 'application/json', Origin: 'https://academy.example' },
+    body: JSON.stringify({ email: 'a@b.co' }),
+  });
+  assert.equal(allowed.status, 202);
+  await new Promise((r) => proxied.server.close(r));
   const r = await fetch(base + '/api/auth/forgot', { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: 'x' });
   assert.equal(r.status, 415);
   assert.equal((await call('GET', '/api/nothing')).status, 404);

@@ -21,9 +21,18 @@ const bool = (v, d) => (v === undefined || v === '' ? d : /^(1|true|yes)$/i.test
 export function loadConfig(env = process.env) {
   const port = Number(env.PORT || 3000);
   const baseUrl = (env.BASE_URL || `http://localhost:${port}`).replace(/\/+$/, '');
+  const allowedOrigins = (env.FRONTEND_ORIGINS || '').split(',').map((v) => v.trim()).filter(Boolean).map((v) => {
+    let url;
+    try { url = new URL(v); } catch { throw new Error(`Invalid FRONTEND_ORIGINS entry: ${v}`); }
+    if (!['http:', 'https:'].includes(url.protocol) || url.pathname !== '/' || url.search || url.hash) {
+      throw new Error(`FRONTEND_ORIGINS entries must be origins without paths: ${v}`);
+    }
+    return url.origin;
+  });
   return {
     port,
     baseUrl,
+    allowedOrigins,
     production: env.NODE_ENV === 'production',
     dbPath: env.DB_PATH === ':memory:' ? ':memory:' : env.DB_PATH ? path.resolve(env.DB_PATH) : path.join(SERVER_DIR, 'data', 'academy.db'),
     publicDir: env.PUBLIC_DIR ? path.resolve(env.PUBLIC_DIR) : path.resolve(SERVER_DIR, '..'),

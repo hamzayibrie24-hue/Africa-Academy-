@@ -70,9 +70,15 @@ export function createApp(cfg, deps = {}) {
       if (!found) throw new HttpError(404, 'notFound');
       const { r, params } = found;
       if (req.method !== 'GET') {
-        // Cross-site form posts are refused: Origin (when present) must be this very site.
+        // Cross-site form posts are refused; configured origins are for the Vercel proxy only.
         const o = req.headers.origin;
-        if (o && new URL(o).host !== req.headers.host) throw new HttpError(403, 'errGeneric');
+        if (o) {
+          let origin;
+          try { origin = new URL(o); } catch { throw new HttpError(403, 'errGeneric'); }
+          if (origin.host !== req.headers.host && !cfg.allowedOrigins.includes(origin.origin)) {
+            throw new HttpError(403, 'errGeneric');
+          }
+        }
       }
       const c = {
         req, res, params, query: url.searchParams, ip: clientIp(req, cfg.trustProxy),
